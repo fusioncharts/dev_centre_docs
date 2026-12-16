@@ -29,7 +29,7 @@ heading: Version 4.3.x
   -   vPlotFillColor, vPlotFillAlpha, wickAlpha and wickColorSource (candlestick).
   -   canvasBaseFlat (3D charts) and highLowBracketColor (sparkline).
   -   checkBoxBgColor, checkBoxBorderColor, checkBoxCheckColor, checkBoxBorderThickness and checkBoxRadius (multiaxisline).
-  -   toolbarColorsInAllStates, toolbarButtonHoverBorderColor, toolbarSymbolHoverColor and toolbarDisabledAlpha.
+  -   toolbarColorsInAllStates, toolbarButtonHoverBorderColor, toolbarSymbolHoverColor and toolbarDisabledAlpha
   -   scrollTrackColor, scrollThumbColor, scrollTrackBorderColor and scrollThumbBorderColor.
 - Added trendValuesOutsideLabels to keep trend values clear of the axis labels on dual y-axis charts, and showErrorBarToolTip for errorbar2d charts.
 - FusionTime: added style options for the chart and its parts:
