@@ -16,25 +16,25 @@ heading: Version 4.3.x
   - `toolTipPaddingX` and `toolTipPaddingY`, and `toolTipPadding` now accept 2 to 4 values in CSS order.
   - `toolTipShadowColor`, `toolTipShadowAlpha`, `toolTipShadowBlur`, `toolTipShadowXOffset` and `toolTipShadowYOffset`.
   - Font size and weight for the tooltip title, label and value (for example, `toolTipTitleFontSize`, `toolTipValueFontWeight`), plus `toolTipLabelColor` and `toolTipValueColor`.
--   Added plotHoverBrightness to brighten a hovered plot by a percent, as CSS brightness() does. It works on column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, maps, cylinder and thermometer charts.
--   Added legend layout attributes: legendItemGap, legendItemFlow, legendIconTextGap, legendRowAlignment and legendItemBgAlpha (box and whisker). legendItemGap also works in FusionTime.
--   Added numeric font weights (100 to 900): captionFontWeight, subCaptionFontWeight, axisNameFontWeight, labelFontWeight, legendItemFontWeight and legendCaptionFontWeight.
--   Added a flat look for gauges with useFlatGaugeFill on cylinder, thermometer, hled and vled charts, with ledUnlitColor, ledUnlitAlpha and ledGapColor for LEDs.
--   Added doughnutHoleBorderThickness, doughnutHoleBorderColor and doughnutHoleBorderAlpha for doughnut charts. centerLabelLeadMacros adds $leadPercent, $leadValue and $leadLabel to the centre label, and showCenterLabel3D shows it on doughnut3d.
--   Added crossLineIn3D and crossLineInRealtime to show the crossline on 3D and real-time charts.
--   Added dataEmptyMessageFontBold, dataEmptyMessageShowBackground and dataEmptyMessageOnEmptySeries to style the no-data message and show it when every series is empty.
--   Added colour attributes:
-  -   usePaletteForChildren (treemap, sunburst) and cyclePaletteColors (radial bar).
-  -   sumColor and sumHoverColor (waterfall2d).
-  -   vPlotFillColor, vPlotFillAlpha, wickAlpha and wickColorSource (candlestick).
-  -   canvasBaseFlat (3D charts) and highLowBracketColor (sparkline).
-  -   checkBoxBgColor, checkBoxBorderColor, checkBoxCheckColor, checkBoxBorderThickness and checkBoxRadius (multiaxisline).
-  -   toolbarColorsInAllStates, toolbarButtonHoverBorderColor, toolbarSymbolHoverColor and toolbarDisabledAlpha
-  -   scrollTrackColor, scrollThumbColor, scrollTrackBorderColor and scrollThumbBorderColor.
-- Added trendValuesOutsideLabels to keep trend values clear of the axis labels on dual y-axis charts, and showErrorBarToolTip for errorbar2d charts.
+-   Added `plotHoverBrightness` to brighten a hovered plot by a percent, as CSS brightness() does. It works on column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, maps, cylinder and thermometer charts.
+-   Added legend layout attributes: `legendItemGap`, `legendItemFlow`, `legendIconTextGap`, `legendRowAlignment` and `legendItemBgAlpha` (Box and Whisker charts). `legendItemGap` also works in FusionTime.
+-   Added numeric font weights (100 to 900) to `captionFontWeight`, `subCaptionFontWeight`, `axisNameFontWeight`, `labelFontWeight`, `legendItemFontWeight` and `legendCaptionFontWeight` attributes.
+-   Added a flat look for Gauges with `useFlatGaugeFill` on **Cylinder**, **Thermometer**, **HLed** and **VLed** charts, with `ledUnlitColor`, `ledUnlitAlpha` and `ledGapColor` for LEDs.
+-   Added `doughnutHoleBorderThickness`, `doughnutHoleBorderColor` and `doughnutHoleBorderAlpha` for Doughnut charts. `centerLabelLeadMacros` adds `$leadPercent`, `$leadValue` and `$leadLabel` to the centre label, and `showCenterLabel3D` shows it on **Doughnut3d**.
+-   Added `crossLineIn3D` and `crossLineInRealtime` to show the Crossline on 3D and Real-time charts.
+-   Added `dataEmptyMessageFontBold`, `dataEmptyMessageShowBackground` and `dataEmptyMessageOnEmptySeries` to style the no-data message and show it when every series is empty.
+-   Added the following colour attributes:
+  - `usePaletteForChildren` (Treemap, Sunburst charts) and `cyclePaletteColors` (Radial bar charts).
+  - `sumColor` and `sumHoverColor` (Waterfall2d).
+  - `vPlotFillColor`, `vPlotFillAlpha`, `wickAlpha` and `wickColorSource` (Candlestick chart).
+  - `canvasBaseFlat` (3D charts) and `highLowBracketColor` (Sparkline chart).
+  - `checkBoxBgColor`, `checkBoxBorderColor`, `checkBoxCheckColor`, `checkBoxBorderThickness` and `checkBoxRadius` (Multiaxisline chart).
+  - `toolbarColorsInAllStates`, `toolbarButtonHoverBorderColor`, `toolbarSymbolHoverColor` and `toolbarDisabledAlpha`.
+  - `scrollTrackColor`, `scrollThumbColor`, `scrollTrackBorderColor` and `scrollThumbBorderColor`.
+- Added `trendValuesOutsideLabels` to keep trend values clear of the axis labels on dual y-axis charts, and `showErrorBarToolTip` for ErrorBar2d charts.
 - FusionTime: added style options for the chart and its parts:
-  - borderRadius, xAxis.style.line and yAxis[].titleMaxLines.
-  - Navigator: navigator.window.style 'mask-outside', navigator.plotConfig, navigator.scrollbar.height and navigator.xAxis.style.
+  - `borderRadius`, `xAxis.style.line` and `yAxis[].titleMaxLines`.
+  - Navigator: `navigator.window.style` 'mask-outside', `navigator.plotConfig`, `navigator.scrollbar.height` and `navigator.xAxis.style`.
   - Tooltip: tooltip.style.label, value, series, total-label, total-value and dimmed.
   - crossline.style 'vertical-band' and the range selector button-underline style.
   - Candlestick: bull-wick and bear-wick opacity, and plotConfig.candlestick.style.volume.fill for the volume colour.
@@ -42,7 +42,7 @@ heading: Version 4.3.x
 
 <h4>Improvements</h4>
 
-- borderRadius now follows the CSS box model: the background and bgImage are rounded and clipped, with or without a border. Maps keep the earlier behaviour.
+- `borderRadius` now follows the CSS box model. The background and bgImage are rounded and clipped, with or without a border. Maps keep the earlier behaviour.
 - Marimekko: showPlotBorder: 2 draws borders between columns only, valuePadding also lifts the x-axis percent values, and valueBorderPadding accepts x,y. Set valuePadding: 0 to keep the percent values on the axis.
 - FusionTime: tooltip.style.header now applies, so the fusion, candy, umber and gammel themes show their tooltip header style. A chart border is now drawn fully inside the chart.
 - dataEmptyMessageFont, dataEmptyMessageFontSize and dataEmptyMessageColor now style the no-data message.
