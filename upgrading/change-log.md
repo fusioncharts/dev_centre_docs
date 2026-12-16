@@ -1,79 +1,61 @@
 ---
 title: FusionCharts Change Log Documentation Guide Today
 description: 'FusionCharts changelog: Detailed release notes covering new features, bug fixes and enhancements across every version of FusionCharts for your dashboard.'
-heading: Version 4.2.x
+heading: Version 4.3.x
 ---
 
-<h2 class="sub-heading">Version 4.2.3</h2>
+<h2 class="sub-heading">Version 4.3.0</h2>
 
-<p class="release-date">30th September, 2026</p>
+<p class="release-date">22nd December, 2026</p>
+
+<h4> New Features</h4>
+
+- FusionCharts 4.3.0 introduces two new themes, **nova-light** and **nova-dark**, for all chart types, FusionTime, and maps. Apply them with theme: 'nova-light' or theme: 'nova-dark'.
+  - Switch between light and dark with the new chart attribute `colorScheme`. Set theme: 'nova' and colorScheme: 'light' or 'dark', or call `chart.setChartAttribute`('colorScheme', 'dark') to switch a rendered chart. Load both **Nova** theme files to switch.
+- Added tooltip styling attributes for all FusionCharts charts:
+-   `toolTipPaddingX` and `toolTipPaddingY`, and `toolTipPadding` now accept 2 to 4 values in CSS order.
+-   `toolTipShadowColor`, `toolTipShadowAlpha`, `toolTipShadowBlur`, `toolTipShadowXOffset` and `toolTipShadowYOffset`.
+-   Font size and weight for the tooltip title, label and value (for example, `toolTipTitleFontSize`, `toolTipValueFontWeight`), plus `toolTipLabelColor` and `toolTipValueColor`.
+-   Added plotHoverBrightness to brighten a hovered plot by a percent, as CSS brightness() does. It works on column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, maps, cylinder and thermometer charts.
+-   Added legend layout attributes: legendItemGap, legendItemFlow, legendIconTextGap, legendRowAlignment and legendItemBgAlpha (box and whisker). legendItemGap also works in FusionTime.
+-   Added numeric font weights (100 to 900): captionFontWeight, subCaptionFontWeight, axisNameFontWeight, labelFontWeight, legendItemFontWeight and legendCaptionFontWeight.
+-   Added a flat look for gauges with useFlatGaugeFill on cylinder, thermometer, hled and vled charts, with ledUnlitColor, ledUnlitAlpha and ledGapColor for LEDs.
+-   Added doughnutHoleBorderThickness, doughnutHoleBorderColor and doughnutHoleBorderAlpha for doughnut charts. centerLabelLeadMacros adds $leadPercent, $leadValue and $leadLabel to the centre label, and showCenterLabel3D shows it on doughnut3d.
+-   Added crossLineIn3D and crossLineInRealtime to show the crossline on 3D and real-time charts.
+-   Added dataEmptyMessageFontBold, dataEmptyMessageShowBackground and dataEmptyMessageOnEmptySeries to style the no-data message and show it when every series is empty.
+-   Added colour attributes:
+  -   usePaletteForChildren (treemap, sunburst) and cyclePaletteColors (radial bar).
+  -   sumColor and sumHoverColor (waterfall2d).
+  -   vPlotFillColor, vPlotFillAlpha, wickAlpha and wickColorSource (candlestick).
+  -   canvasBaseFlat (3D charts) and highLowBracketColor (sparkline).
+  -   checkBoxBgColor, checkBoxBorderColor, checkBoxCheckColor, checkBoxBorderThickness and checkBoxRadius (multiaxisline).
+  -   toolbarColorsInAllStates, toolbarButtonHoverBorderColor, toolbarSymbolHoverColor and toolbarDisabledAlpha.
+  -   scrollTrackColor, scrollThumbColor, scrollTrackBorderColor and scrollThumbBorderColor.
+- Added trendValuesOutsideLabels to keep trend values clear of the axis labels on dual y-axis charts, and showErrorBarToolTip for errorbar2d charts.
+- FusionTime: added style options for the chart and its parts:
+  - borderRadius, xAxis.style.line and yAxis[].titleMaxLines.
+  - Navigator: navigator.window.style 'mask-outside', navigator.plotConfig, navigator.scrollbar.height and navigator.xAxis.style.
+  - Tooltip: tooltip.style.label, value, series, total-label, total-value and dimmed.
+  - crossline.style 'vertical-band' and the range selector button-underline style.
+  - Candlestick: bull-wick and bear-wick opacity, and plotConfig.candlestick.style.volume.fill for the volume colour.
+  - A filter: 'brightness(N%)' in any style now works in every browser.
 
 <h4>Improvements</h4>
 
-- FusionCharts 4.2.3 upgraded the **DOMPurify** library from **3.3.3** to **3.4.16**, resolving open security advisories. **DOMPurify** is used internally to clean and sanitize the content rendered inside chart tooltips.
+- borderRadius now follows the CSS box model: the background and bgImage are rounded and clipped, with or without a border. Maps keep the earlier behaviour.
+- Marimekko: showPlotBorder: 2 draws borders between columns only, valuePadding also lifts the x-axis percent values, and valueBorderPadding accepts x,y. Set valuePadding: 0 to keep the percent values on the axis.
+- FusionTime: tooltip.style.header now applies, so the fusion, candy, umber and gammel themes show their tooltip header style. A chart border is now drawn fully inside the chart.
+- dataEmptyMessageFont, dataEmptyMessageFontSize and dataEmptyMessageColor now style the no-data message.
+- When a theme sets messageLogColor, the real-time message log text takes the chart's base font colour.
+- Type definitions now support theme names with a hyphen, such as nova-light. 
 
 <h4>Fixes</h4>
 
-- Fixed an issue where hovering a legend item in multi-series stacked charts only highlighted the first plot instead of every plot in that series. This affected `msstackedcolumn2d`, `msstackedbar2d`, and any chart with a legend label long enough to be truncated.
-- FusionCharts 4.2.3 resolved an error where dragging the last task bar on a `Gantt chart` row would throw an uncaught exception when `percentComplete` was set, or when `allowTaskbarOverlap` was enabled. Task bars continue to stop correctly against their neighbors unless overlap is explicitly allowed.
-
-
-<h2 class="sub-heading">Version 4.2.2</h2>
-
-<p class="release-date">1st April, 2026</p>
-  
-<h4>Improvements</h4>
-
-- FusionCharts 4.2.2 improved how the **jQuery** plugin is delivered to make it easier and more reliable to use. The plugin is now officially hosted on the FusionCharts CDN, with both [versioned](https://cdn.fusioncharts.com/jquery-fusioncharts/v2.0.1/jquery.fusioncharts.min.js) and [latest](https://cdn.fusioncharts.com/jquery-fusioncharts/latest/jquery.fusioncharts.min.js) paths available.
-
-<h4>Fixes</h4>
-
-- FusionCharts 4.2.2 fixed chart behavior when the chart type is changed. The scroll position now automatically resets to the beginning, providing a more consistent and predictable experience when switching between charts.
-- Fixed zoom and scroll behavior in `ZoomLine` charts. Zoom and reset states are now correctly maintained when navigating across multiple zoom levels and using scroll.
-- Resolved an issue where enabling `showPlotBorder` and `plotBorderThickness` caused thin internal lines to appear in negative stacks. Borders are now rendered consistently, resulting in clean, seamless borders between segments and more consistent visuals in `stacked-column-2d` charts.
-
-
-<h2 class="sub-heading">Version 4.2.1</h2>
-
-<p class="release-date">30th January, 2026</p>
-  
-<h4>Improvements</h4>
-
-- Enhanced the behavior of **Horizontal Legend Scrolling** to work independently from vertical scrolling. This ensures smoother navigation and prevents horizontal scroll actions from affecting vertical movement. Refined scrollbar sizing to improve alignment and prevent extra padding, resulting in a cleaner legend layout.
-- FusionCharts 4.2.1 introduces `maxpadding`, `minpadding`, and `strictpadding` attributes to configure **Axis Domain Padding** in `TimeSeries` charts. When strict mode is enabled, charts can render with explicitly defined **minimum** and **maximum** values. Default auto‑padding behavior remains unchanged for all other cases.
-- Updated the **jsPDF** dependency to version 4.0.0 for PDF export, addressing security updates while maintaining existing PDF generation behavior unchanged.
-
-
-<h2 class="sub-heading">Version 4.2.0</h2>
-
-<p class="release-date">5th September, 2025</p>
-
-<h4>New Features</h4>
-
-- FusionCharts version 4.2 introduces the `ignoredepthforlineplots` attribute, which, when set to `true`, makes the leftover line plot in an `mscolumn3dlinedy` or `stackedcolumn3dlinedy` chart act as a 2D line. Otherwise, the line continues to appear in 3D.
-- FusionCharts version 4.2.0 introduces support for inverse axes in **Scatter** and **Bubble** charts. You can now reverse the **X** and **Y** axes by setting the new attributes `reversexaxis` and `reverseyaxis` to `true` in the chart configuration. 
-  
-<h4>Improvements</h4>
-
-- Upgraded third-party integrations of C#, Python, and JAVA support to the latest version of the framework:
-  - C#: Upgraded to v2 major version, now supporting .NET 9.
-  - Python: Upgraded to v2 major version, now supporting Python 3.13.5 and Django 5.2.4.
-  - Java: Upgraded to v2 major version, now supporting Java 24.
-- Added descriptions and documentation for the `legendWidth` attribute, which allows managing legend width and avoiding unwanted scrollbars on legendbox.
-- Added an explicit **Webpack** public path assignment to ensure compatibility in non-browser-like environments such as **React Native WebView**.
-- Upgraded third-party integrations support to the latest version of the framework:
-  - Upgraded `react-fusioncharts` integration supports the latest version of **React v19**.
-  - Upgraded `vue-fusioncharts` integration supports the version **Vue 3.5.17**.
-  - Upgraded `angular-fusioncharts` integration supports **Angular v20**.
-
-<h4>Fixes</h4>
-
-- Resolved an **Accessibility** issue where resizing a chart using the Accessibility module changed the focus.
-- Fixed an issue where the **Color Range** for maps was not working as expected in the latest version.
-- Resolved an issue where the **Hover effect** did not work correctly when having multiple markers in FusionMaps.
-- Fixed the issue where the **Legend Caption** exceeded the legend box limit, overlapping with the chart. Also, when using the `chartBottomMargin` attribute, ensure that the value is set to a value higher than 5px; otherwise, the trial watermark and legend will overlap.
-- Resolved the issue where **JS** threw an error when opening the popup view in **Scroll** charts. This issue affected the following chart types: `scrollColumn2d`, `scrollBar2D`, `scrollcombi2d`, and `scrollStackedBar2D`.
-- FusionCharts version 4.2 resolved an issue where the `displayValue` was unable to render the ampersand (&) symbol in various chart types.
-- Resolved an issue that prevented the `react-fusioncharts` component from rendering correctly inside the **shadow DOM**.
-- Resolved an issue where **Tooltips** did not display upon hovering over values on an `Errorline` chart. Now, the tooltips are shown as expected.
-- Resolved the issue where **ReactJS FusionCharts** did not work as expected when using **StrictMode**. Users using React version 17 can use `react-fusioncharts` version 4.1.0, while those using React version 18 or higher should use the latest `react-fusioncharts` version.
+- Resolved an issue where a theme value ending in an escaped "!important" was written as "!imporant" and dropped by the browser.
+- Themes can now set the background of the FusionTime date range calendar.
+- Resolved an issue where, with several themes on one chart, a theme value written as a function was lost to an earlier theme.
+- Resolved an issue where a FusionTime chart without data markers failed to render with a theme that styles data markers.
+- Resolved an issue where every map region took one colour when a theme supplied colour stops for a map without its own.
+- Resolved errors on marimekko, stacked bar, stacked column, multi-axis, drag node and error scatter charts with an empty dataset or categories.
+- Resolved an error on mouse move over a drag node chart with no data.
+- Resolved a y: NaN console error in FusionTime while the date range popup is open. 
