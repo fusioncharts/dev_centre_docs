@@ -13,9 +13,9 @@ heading: Version 4.3.x
 - FusionCharts 4.3.0 introduces two new themes, **nova-light** and **nova-dark**, for all chart types, FusionTime, and maps. Apply them with theme: 'nova-light' or theme: 'nova-dark'.
   - Switch between light and dark with the new chart attribute `colorScheme`. Set theme: 'nova' and colorScheme: 'light' or 'dark', or call `chart.setChartAttribute`('colorScheme', 'dark') to switch a rendered chart. Load both **Nova** theme files to switch.
 - Added tooltip styling attributes for all FusionCharts charts:
--   `toolTipPaddingX` and `toolTipPaddingY`, and `toolTipPadding` now accept 2 to 4 values in CSS order.
--   `toolTipShadowColor`, `toolTipShadowAlpha`, `toolTipShadowBlur`, `toolTipShadowXOffset` and `toolTipShadowYOffset`.
--   Font size and weight for the tooltip title, label and value (for example, `toolTipTitleFontSize`, `toolTipValueFontWeight`), plus `toolTipLabelColor` and `toolTipValueColor`.
+  - `toolTipPaddingX` and `toolTipPaddingY`, and `toolTipPadding` now accept 2 to 4 values in CSS order.
+  - `toolTipShadowColor`, `toolTipShadowAlpha`, `toolTipShadowBlur`, `toolTipShadowXOffset` and `toolTipShadowYOffset`.
+  - Font size and weight for the tooltip title, label and value (for example, `toolTipTitleFontSize`, `toolTipValueFontWeight`), plus `toolTipLabelColor` and `toolTipValueColor`.
 -   Added plotHoverBrightness to brighten a hovered plot by a percent, as CSS brightness() does. It works on column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, maps, cylinder and thermometer charts.
 -   Added legend layout attributes: legendItemGap, legendItemFlow, legendIconTextGap, legendRowAlignment and legendItemBgAlpha (box and whisker). legendItemGap also works in FusionTime.
 -   Added numeric font weights (100 to 900): captionFontWeight, subCaptionFontWeight, axisNameFontWeight, labelFontWeight, legendItemFontWeight and legendCaptionFontWeight.
