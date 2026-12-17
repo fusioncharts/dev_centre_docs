@@ -25,6 +25,7 @@ heading: Version 4.3.x
 -   Added `dataEmptyMessageFontBold`, `dataEmptyMessageShowBackground` and `dataEmptyMessageOnEmptySeries` to style the no-data message and show it when every series is empty.
 -   Added the following colour attributes:
   - `usePaletteForChildren` (Treemap, Sunburst charts) and `cyclePaletteColors` (Radial bar charts).
+
   - `sumColor` and `sumHoverColor` (Waterfall2d).
   - `vPlotFillColor`, `vPlotFillAlpha`, `wickAlpha` and `wickColorSource` (Candlestick chart).
   - `canvasBaseFlat` (3D charts) and `highLowBracketColor` (Sparkline chart).
