@@ -10,28 +10,40 @@ heading: Version 4.3.x
 
 <h4> New Features</h4>
 
-- FusionCharts 4.3.0 introduces two new themes, **nova-light** and **nova-dark**, for all chart types, FusionTime, and maps. Apply them with theme: 'nova-light' or theme: 'nova-dark'.
-  - Switch between light and dark with the new chart attribute `colorScheme`. Set theme: 'nova' and colorScheme: 'light' or 'dark', or call `chart.setChartAttribute`('colorScheme', 'dark') to switch a rendered chart. Load both **Nova** theme files to switch.
-- Added tooltip styling attributes for all FusionCharts charts:
-  - `toolTipPaddingX` and `toolTipPaddingY`, and `toolTipPadding` now accept 2 to 4 values in CSS order.
-  - `toolTipShadowColor`, `toolTipShadowAlpha`, `toolTipShadowBlur`, `toolTipShadowXOffset` and `toolTipShadowYOffset`.
-  - Font size and weight for the tooltip title, label and value (for example, `toolTipTitleFontSize`, `toolTipValueFontWeight`), plus `toolTipLabelColor` and `toolTipValueColor`.
--   Added `plotHoverBrightness` to brighten a hovered plot by a percent, as CSS brightness() does. It works on column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, maps, cylinder and thermometer charts.
--   Added legend layout attributes: `legendItemGap`, `legendItemFlow`, `legendIconTextGap`, `legendRowAlignment` and `legendItemBgAlpha` (Box and Whisker charts). `legendItemGap` also works in FusionTime.
--   Added numeric font weights (100 to 900) to `captionFontWeight`, `subCaptionFontWeight`, `axisNameFontWeight`, `labelFontWeight`, `legendItemFontWeight` and `legendCaptionFontWeight` attributes.
--   Added a flat look for Gauges with `useFlatGaugeFill` on **Cylinder**, **Thermometer**, **HLed** and **VLed** charts, with `ledUnlitColor`, `ledUnlitAlpha` and `ledGapColor` for LEDs.
--   Added `doughnutHoleBorderThickness`, `doughnutHoleBorderColor` and `doughnutHoleBorderAlpha` for Doughnut charts. `centerLabelLeadMacros` adds `$leadPercent`, `$leadValue` and `$leadLabel` to the centre label, and `showCenterLabel3D` shows it on **Doughnut3d**.
--   Added `crossLineIn3D` and `crossLineInRealtime` to show the Crossline on 3D and Real-time charts.
--   Added `dataEmptyMessageFontBold`, `dataEmptyMessageShowBackground` and `dataEmptyMessageOnEmptySeries` to style the no-data message and show it when every series is empty.
-- Added `trendValuesOutsideLabels` to keep trend values clear of the axis labels on dual y-axis charts, and `showErrorBarToolTip` for ErrorBar2d charts.
-- Added the following color attributes:
-  - `usePaletteForChildren` (Treemap, Sunburst charts) and `cyclePaletteColors` (Radial bar charts).
-  - `sumColor` and `sumHoverColor` (Waterfall2d).
-  - `vPlotFillColor`, `vPlotFillAlpha`, `wickAlpha` and `wickColorSource` (Candlestick chart).
-  - `canvasBaseFlat` (3D charts) and `highLowBracketColor` (Sparkline chart).
-  - `checkBoxBgColor`, `checkBoxBorderColor`, `checkBoxCheckColor`, `checkBoxBorderThickness` and `checkBoxRadius` (Multiaxisline chart).
-  - `toolbarColorsInAllStates`, `toolbarButtonHoverBorderColor`, `toolbarSymbolHoverColor` and `toolbarDisabledAlpha`.
-  - `scrollTrackColor`, `scrollThumbColor`, `scrollTrackBorderColor` and `scrollThumbBorderColor`.
+- FusionCharts 4.3.0 introduces two new themes, **nova-light** and **nova-dark**, for all chart types, FusionTime and maps. Apply them with `theme: 'nova-light'` or `theme: 'nova-dark'`.
+  - Use the new `colorScheme` chart attribute to switch between light and dark. Set `theme: 'nova'` with `colorScheme: 'light'` or `colorScheme: 'dark'`, or call `chart.setChartAttribute('colorScheme', 'dark')` on a rendered chart. Both Nova theme files must be loaded to switch.
+- Added tooltip styling attributes for all charts:
+  - **Padding:** `toolTipPaddingX` and `toolTipPaddingY`. `toolTipPadding` now accepts 2 to 4 values in CSS order.
+  - **Shadow:** `toolTipShadowColor`, `toolTipShadowAlpha`, `toolTipShadowBlur`, `toolTipShadowXOffset` and `toolTipShadowYOffset`.
+  - **Text:** font size and weight for the tooltip title, label and value (for example, `toolTipTitleFontSize` and `toolTipValueFontWeight`), plus `toolTipLabelColor` and `toolTipValueColor`.
+- FusionCharts 4.3.0 adds hover and crossline attributes:
+  - `plotHoverBrightness` brightens a hovered plot by a percentage, like CSS `brightness()`. It works on Column, Bar, Pie, Doughnut, Funnel, Pyramid, Heatmap, Multi-level Pie, Radial Bar, Treemap, Sunburst, Waterfall, Box and Whisker, Pareto, Bubble, Cylinder and Thermometer charts, as well as maps.
+  - `crossLineIn3D` and `crossLineInRealtime` show the crossline on 3D and real-time charts.
+- Added legend layout attributes:
+  - `legendItemGap`, `legendItemFlow`, `legendIconTextGap` and `legendRowAlignment`. `legendItemGap` also works in FusionTime.
+  - `legendItemBgAlpha` for Box and Whisker charts.
+- Added numeric font weights (100 to 900) to `captionFontWeight`, `subCaptionFontWeight`, `axisNameFontWeight`, `labelFontWeight`, `legendItemFontWeight` and `legendCaptionFontWeight`.
+- Added no-data message attributes: `dataEmptyMessageFontBold` and `dataEmptyMessageShowBackground` style the message, and `dataEmptyMessageOnEmptySeries` shows it when every series is empty.
+- FusionCharts 4.3.0 introduces new color and fill attributes:
+  - **Waterfall 2D:** `sumColor` and `sumHoverColor` set the color of the sum column and its hover color.
+  - **Candlestick:** `vPlotFillColor`, `vPlotFillAlpha`, `wickAlpha` and `wickColorSource`.
+  - **Treemap and Sunburst:** `usePaletteForChildren` applies palette colors to child nodes.
+  - **Radial Bar:** `cyclePaletteColors` cycles through the palette colors.
+  - **Sparkline:** `highLowBracketColor`.
+  - **LED gauges (HLED and VLED):** `ledUnlitColor`, `ledUnlitAlpha` and `ledGapColor` style unlit segments and gaps.
+- FusionCharts 4.3.0 adds style and border attributes:
+  - **Gauges (Cylinder, Thermometer, HLED and VLED):** `useFlatGaugeFill` gives gauges a flat look.
+  - **3D charts:** `canvasBaseFlat` makes the canvas base flat.
+  - **Doughnut:** `doughnutHoleBorderThickness`, `doughnutHoleBorderColor` and `doughnutHoleBorderAlpha` style the hole border.
+- This release adds label and tooltip attributes:
+  - **Doughnut:** `centerLabelLeadMacros` adds the `$leadPercent`, `$leadValue` and `$leadLabel` macros to the center label, and `showCenterLabel3D` shows the center label on Doughnut 3D charts.
+  - **Dual y-axis charts:** `trendValuesOutsideLabels` keeps trend values clear of the axis labels.
+  - **ErrorBar 2D:** `showErrorBarToolTip` shows tooltips for error bars.
+- FusionCharts 4.3.0 added toolbar, scroll bar and checkbox attributes:
+  - **Toolbar (all charts):** `toolbarColorsInAllStates`, `toolbarButtonHoverBorderColor`, `toolbarSymbolHoverColor` and `toolbarDisabledAlpha`.
+  - **Scroll bar (scroll charts):** `scrollTrackColor`, `scrollThumbColor`, `scrollTrackBorderColor` and `scrollThumbBorderColor`.
+  - **Multi-axis line:** `checkBoxBgColor`, `checkBoxBorderColor`, `checkBoxCheckColor`, `checkBoxBorderThickness` and `checkBoxRadius` style the axis checkboxes.
+ 
  - FusionTime: added style options for the chart and its parts:
   - `borderRadius`, `xAxis.style.line` and `yAxis[].titleMaxLines`.
   - Navigator: `navigator.window.style` 'mask-outside', `navigator.plotConfig`, `navigator.scrollbar.height` and `navigator.xAxis.style`.
