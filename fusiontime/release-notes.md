@@ -10,31 +10,30 @@ heading: Release Notes
 
 <h4>New Features</h4>
 
-- FusionTime: added style options for the chart and its components:
-  - **Chart:** `borderRadius` rounds the chart corners.
-  - **Axes:** `xAxis.style.line` styles the x-axis line, and `yAxis[].titleMaxLines` sets the maximum number of lines for a y-axis title.
-  - **Navigator:**
+FusionTime version TBD adds style options for the chart and its components:
+
+- **Chart:** `borderRadius` rounds the chart corners.
+- **Axes:** `xAxis.style.line` styles the x-axis line, and `yAxis[].titleMaxLines` sets the maximum number of lines for a y-axis title.
+- **Navigator:**
     - `navigator.window.style` adds a `mask-outside` style for the area outside the selected window.
     - `navigator.plotConfig` configures the plots shown in the navigator.
     - `navigator.scrollbar.height` sets the scroll bar height.
     - `navigator.xAxis.style` styles the navigator's x-axis.
-  - **Tooltip:** `tooltip.style` adds the `label`, `value`, `series`, `total-label`, `total-value`, and `dimmed` styles.
-  - **Crossline:** `crossline.style` adds a `vertical-band` style.
-  - **Range selector:** added a `button-underline` style for the selector buttons.
-  - **Candlestick:** the `bull-wick` and `bear-wick` styles now support opacity, and `plotConfig.candlestick.style.volume.fill` sets the color of the volume bars.
+- **Tooltip:** `tooltip.style` adds the `label`, `value`, `series`, `total-label`, `total-value`, and `dimmed` styles.
+- **Crossline:** `crossline.style` adds a `vertical-band` style.
+- **Range selector:** added a `button-underline` style for the selector buttons.
+- **Candlestick:** the `bull-wick` and `bear-wick` styles now support opacity, and `plotConfig.candlestick.style.volume.fill` sets the color of the volume bars.
 
 <h4>Improvements</h4>
 
-- FusionTime:
-  - `tooltip.style.header` now applies, so the `fusion`, `candy`, `umber` and `gammel` themes show their tooltip header styles.
-  - The chart border is now drawn fully inside the chart.
+- `tooltip.style.header` now applies, so the `fusion`, `candy`, `umber` and `gammel` themes show their tooltip header styles.
+- The chart border is now drawn fully inside the chart.
 
 <h4>Fixes</h4>
 
-- FusionTime:
-  - Resolved an issue where themes couldn't set the background of the date range calendar.
-  - Resolved an issue where a chart without data markers failed to render with a theme that styles data markers.
-  - Resolved a `y: NaN` console error that appeared while the date range popup was open.
+- Resolved an issue where themes couldn't set the background of the date range calendar.
+- Resolved an issue where a chart without data markers failed to render with a theme that styles data markers.
+- Resolved a `y: NaN` console error that appeared while the date range popup was open.
 
 <h2 class="sub-heading">Version 2.9.1</h2>
 
