@@ -26,12 +26,11 @@ FusionTime version TBD adds style options for the chart and its components:
 
 <h4>Improvements</h4>
 
-- `tooltip.style.header` now applies, so the `fusion`, `candy`, `umber` and `gammel` themes show their tooltip header styles.
-- The chart border is now drawn fully inside the chart.
+- `tooltip.style.header` now applies, so the `fusion`, `candy`, `umber` and `gammel` themes show their tooltip header styles. The chart border is now drawn fully inside the chart.
 
 <h4>Fixes</h4>
 
-- Resolved an issue where themes couldn't set the background of the date range calendar.
+- Resolved an issue where themes could not set the background of the date range calendar.
 - Resolved an issue where a chart without data markers failed to render with a theme that styles data markers.
 - Resolved a `y: NaN` console error that appeared while the date range popup was open.
 
