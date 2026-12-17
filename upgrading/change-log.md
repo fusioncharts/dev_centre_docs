@@ -54,20 +54,19 @@ heading: Version 4.3.x
 
 <h4>Improvements</h4>
 
-- `borderRadius` now follows the CSS box model. The background and bgImage are rounded and clipped, with or without a border. Maps keep the earlier behaviour.
-- Marimekko: showPlotBorder: 2 draws borders between columns only, valuePadding also lifts the x-axis percent values, and valueBorderPadding accepts x,y. Set valuePadding: 0 to keep the percent values on the axis.
-- FusionTime: tooltip.style.header now applies, so the fusion, candy, umber and gammel themes show their tooltip header style. A chart border is now drawn fully inside the chart.
-- dataEmptyMessageFont, dataEmptyMessageFontSize and dataEmptyMessageColor now style the no-data message.
-- When a theme sets messageLogColor, the real-time message log text takes the chart's base font colour.
-- Type definitions now support theme names with a hyphen, such as nova-light. 
+- `borderRadius` now follows the CSS box model. The background and background image are rounded and clipped, with or without a border. Maps keep the earlier behavior.
+- Improved Marimekko charts:
+  - `showPlotBorder: 2` draws borders only between columns.
+  - `valuePadding` now also moves the x-axis percent values. Set `valuePadding: 0` to keep them on the axis.
+  - `valueBorderPadding` now accepts separate x and y values (`x,y`).
+- `dataEmptyMessageFont`, `dataEmptyMessageFontSize` and `dataEmptyMessageColor` now style the no-data message.
+- When a theme sets `messageLogColor`, the real-time message log text now uses the chart's base font color.
+- Type definitions now support theme names that contain a hyphen, such as `nova-light`.
 
 <h4>Fixes</h4>
 
-- Resolved an issue where a theme value ending in an escaped "!important" was written as "!imporant" and dropped by the browser.
-- Themes can now set the background of the FusionTime date range calendar.
-- Resolved an issue where, with several themes on one chart, a theme value written as a function was lost to an earlier theme.
-- Resolved an issue where a FusionTime chart without data markers failed to render with a theme that styles data markers.
-- Resolved an issue where every map region took one colour when a theme supplied colour stops for a map without its own.
-- Resolved errors on marimekko, stacked bar, stacked column, multi-axis, drag node and error scatter charts with an empty dataset or categories.
-- Resolved an error on mouse move over a drag node chart with no data.
-- Resolved a y: NaN console error in FusionTime while the date range popup is open. 
+- Resolved an issue where a theme value ending in an escaped `!important` was written as `!imporant` and ignored by the browser.
+- Fixed an issue where with several themes applied to one chart, a theme value defined as a function was overwritten by an earlier theme.
+- Resolved an issue where all map regions showed the same color when a theme supplied color stops for a map that had none of its own.
+- FusionCharts version 4.3.0 fixed errors on Marimekko, Stacked Bar, Stacked Column, Multi-axis, Drag Node and Error Scatter charts with an empty dataset or empty categories.
+- Resolved an error when moving the mouse over a Drag Node chart with no data.
