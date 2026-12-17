@@ -24,14 +24,13 @@ heading: Version 4.3.x
 -   Added `crossLineIn3D` and `crossLineInRealtime` to show the Crossline on 3D and Real-time charts.
 -   Added `dataEmptyMessageFontBold`, `dataEmptyMessageShowBackground` and `dataEmptyMessageOnEmptySeries` to style the no-data message and show it when every series is empty.
 -   Added the following colour attributes:
-  - `usePaletteForChildren` (Treemap, Sunburst charts) and `cyclePaletteColors` (Radial bar charts).
-
-  - `sumColor` and `sumHoverColor` (Waterfall2d).
-  - `vPlotFillColor`, `vPlotFillAlpha`, `wickAlpha` and `wickColorSource` (Candlestick chart).
-  - `canvasBaseFlat` (3D charts) and `highLowBracketColor` (Sparkline chart).
-  - `checkBoxBgColor`, `checkBoxBorderColor`, `checkBoxCheckColor`, `checkBoxBorderThickness` and `checkBoxRadius` (Multiaxisline chart).
-  - `toolbarColorsInAllStates`, `toolbarButtonHoverBorderColor`, `toolbarSymbolHoverColor` and `toolbarDisabledAlpha`.
-  - `scrollTrackColor`, `scrollThumbColor`, `scrollTrackBorderColor` and `scrollThumbBorderColor`.
+  -   `usePaletteForChildren` (Treemap, Sunburst charts) and `cyclePaletteColors` (Radial bar charts).
+  -   `sumColor` and `sumHoverColor` (Waterfall2d).
+  -   `vPlotFillColor`, `vPlotFillAlpha`, `wickAlpha` and `wickColorSource` (Candlestick chart).
+  -   `canvasBaseFlat` (3D charts) and `highLowBracketColor` (Sparkline chart).
+  -   `checkBoxBgColor`, `checkBoxBorderColor`, `checkBoxCheckColor`, `checkBoxBorderThickness` and `checkBoxRadius` (Multiaxisline chart).
+  -   `toolbarColorsInAllStates`, `toolbarButtonHoverBorderColor`, `toolbarSymbolHoverColor` and `toolbarDisabledAlpha`.
+  -   `scrollTrackColor`, `scrollThumbColor`, `scrollTrackBorderColor` and `scrollThumbBorderColor`.
 - Added `trendValuesOutsideLabels` to keep trend values clear of the axis labels on dual y-axis charts, and `showErrorBarToolTip` for ErrorBar2d charts.
 - FusionTime: added style options for the chart and its parts:
   - `borderRadius`, `xAxis.style.line` and `yAxis[].titleMaxLines`.
