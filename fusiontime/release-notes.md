@@ -36,6 +36,8 @@ heading: Release Notes
   - Resolved an issue where a chart without data markers failed to render with a theme that styles data markers.
   - Resolved a `y: NaN` console error that appeared while the date range popup was open.
 
+<h2 class="sub-heading">Version 2.9.1</h2>
+
 <p class="release-date">13th November, 2024</p>
 
 <h4>Fixes</h4>
