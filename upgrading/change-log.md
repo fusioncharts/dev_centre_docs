@@ -43,14 +43,6 @@ heading: Version 4.3.x
   - **Toolbar (all charts):** `toolbarColorsInAllStates`, `toolbarButtonHoverBorderColor`, `toolbarSymbolHoverColor` and `toolbarDisabledAlpha`.
   - **Scroll bar (scroll charts):** `scrollTrackColor`, `scrollThumbColor`, `scrollTrackBorderColor` and `scrollThumbBorderColor`.
   - **Multi-axis line:** `checkBoxBgColor`, `checkBoxBorderColor`, `checkBoxCheckColor`, `checkBoxBorderThickness` and `checkBoxRadius` style the axis checkboxes.
- 
- - FusionTime: added style options for the chart and its parts:
-  - `borderRadius`, `xAxis.style.line` and `yAxis[].titleMaxLines`.
-  - Navigator: `navigator.window.style` 'mask-outside', `navigator.plotConfig`, `navigator.scrollbar.height` and `navigator.xAxis.style`.
-  - Tooltip: tooltip.style.label, value, series, total-label, total-value and dimmed.
-  - crossline.style 'vertical-band' and the range selector button-underline style.
-  - Candlestick: bull-wick and bear-wick opacity, and plotConfig.candlestick.style.volume.fill for the volume colour.
-  - A filter: 'brightness(N%)' in any style now works in every browser.
 
 <h4>Improvements</h4>
 
@@ -66,7 +58,7 @@ heading: Version 4.3.x
 <h4>Fixes</h4>
 
 - Resolved an issue where a theme value ending in an escaped `!important` was written as `!imporant` and ignored by the browser.
-- Fixed an issue where with several themes applied to one chart, a theme value defined as a function was overwritten by an earlier theme.
+- Fixed an issue where, with several themes applied to one chart, a theme value defined as a function was overwritten by an earlier theme.
 - Resolved an issue where all map regions showed the same color when a theme supplied color stops for a map that had none of its own.
 - FusionCharts version 4.3.0 fixed errors on Marimekko, Stacked Bar, Stacked Column, Multi-axis, Drag Node and Error Scatter charts with an empty dataset or empty categories.
 - Resolved an error when moving the mouse over a Drag Node chart with no data.
