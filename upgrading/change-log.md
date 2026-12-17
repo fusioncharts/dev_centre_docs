@@ -14,35 +14,35 @@ heading: Version 4.3.x
   - Use the new `colorScheme` chart attribute to switch between light and dark. Set `theme: 'nova'` with `colorScheme: 'light'` or `colorScheme: 'dark'`, or call `chart.setChartAttribute('colorScheme', 'dark')` on a rendered chart. Both Nova theme files must be loaded to switch.
 - Added tooltip styling attributes for all charts:
   - **Padding:** `toolTipPaddingX` and `toolTipPaddingY`. `toolTipPadding` now accepts 2 to 4 values in CSS order.
-  - **Shadow:** `toolTipShadowColor`, `toolTipShadowAlpha`, `toolTipShadowBlur`, `toolTipShadowXOffset` and `toolTipShadowYOffset`.
+  - **Shadow:** `toolTipShadowColor`, `toolTipShadowAlpha`, `toolTipShadowBlur`, `toolTipShadowXOffset`, and `toolTipShadowYOffset`.
   - **Text:** font size and weight for the tooltip title, label and value (for example, `toolTipTitleFontSize` and `toolTipValueFontWeight`), plus `toolTipLabelColor` and `toolTipValueColor`.
 - FusionCharts 4.3.0 adds hover and crossline attributes:
-  - `plotHoverBrightness` brightens a hovered plot by a percentage, like CSS `brightness()`. It works on Column, Bar, Pie, Doughnut, Funnel, Pyramid, Heatmap, Multi-level Pie, Radial Bar, Treemap, Sunburst, Waterfall, Box and Whisker, Pareto, Bubble, Cylinder and Thermometer charts, as well as maps.
+  - `plotHoverBrightness` brightens a hovered plot by a percentage, like CSS `brightness()`. It works on Column, Bar, Pie, Doughnut, Funnel, Pyramid, Heatmap, Multi-level Pie, Radial Bar, Treemap, Sunburst, Waterfall, Box and Whisker, Pareto, Bubble, Cylinder, and Thermometer charts, as well as in maps.
   - `crossLineIn3D` and `crossLineInRealtime` show the crossline on 3D and real-time charts.
 - Added legend layout attributes:
   - `legendItemGap`, `legendItemFlow`, `legendIconTextGap` and `legendRowAlignment`. `legendItemGap` also works in FusionTime.
   - `legendItemBgAlpha` for Box and Whisker charts.
 - Added numeric font weights (100 to 900) to `captionFontWeight`, `subCaptionFontWeight`, `axisNameFontWeight`, `labelFontWeight`, `legendItemFontWeight` and `legendCaptionFontWeight`.
 - Added no-data message attributes: `dataEmptyMessageFontBold` and `dataEmptyMessageShowBackground` style the message, and `dataEmptyMessageOnEmptySeries` shows it when every series is empty.
-- FusionCharts 4.3.0 introduces new color and fill attributes:
+- FusionCharts 4.3.0 introduces the following new color and fill attributes:
   - **Waterfall 2D:** `sumColor` and `sumHoverColor` set the color of the sum column and its hover color.
   - **Candlestick:** `vPlotFillColor`, `vPlotFillAlpha`, `wickAlpha` and `wickColorSource`.
   - **Treemap and Sunburst:** `usePaletteForChildren` applies palette colors to child nodes.
   - **Radial Bar:** `cyclePaletteColors` cycles through the palette colors.
   - **Sparkline:** `highLowBracketColor`.
   - **LED gauges (HLED and VLED):** `ledUnlitColor`, `ledUnlitAlpha` and `ledGapColor` style unlit segments and gaps.
-- FusionCharts 4.3.0 adds style and border attributes:
+- FusionCharts 4.3.0 adds style and border attributes to the following charts:
   - **Gauges (Cylinder, Thermometer, HLED and VLED):** `useFlatGaugeFill` gives gauges a flat look.
   - **3D charts:** `canvasBaseFlat` makes the canvas base flat.
   - **Doughnut:** `doughnutHoleBorderThickness`, `doughnutHoleBorderColor` and `doughnutHoleBorderAlpha` style the hole border.
-- This release adds label and tooltip attributes:
+- This release adds label and tooltip attributes to the following charts:
   - **Doughnut:** `centerLabelLeadMacros` adds the `$leadPercent`, `$leadValue` and `$leadLabel` macros to the center label, and `showCenterLabel3D` shows the center label on Doughnut 3D charts.
   - **Dual y-axis charts:** `trendValuesOutsideLabels` keeps trend values clear of the axis labels.
   - **ErrorBar 2D:** `showErrorBarToolTip` shows tooltips for error bars.
-- FusionCharts 4.3.0 added toolbar, scroll bar and checkbox attributes:
-  - **Toolbar (all charts):** `toolbarColorsInAllStates`, `toolbarButtonHoverBorderColor`, `toolbarSymbolHoverColor` and `toolbarDisabledAlpha`.
-  - **Scroll bar (scroll charts):** `scrollTrackColor`, `scrollThumbColor`, `scrollTrackBorderColor` and `scrollThumbBorderColor`.
-  - **Multi-axis line:** `checkBoxBgColor`, `checkBoxBorderColor`, `checkBoxCheckColor`, `checkBoxBorderThickness` and `checkBoxRadius` style the axis checkboxes.
+- FusionCharts 4.3.0 added the following toolbar, scroll bar, and checkbox attributes:
+  - **Toolbar (all charts):** `toolbarColorsInAllStates`, `toolbarButtonHoverBorderColor`, `toolbarSymbolHoverColor`, and `toolbarDisabledAlpha`.
+  - **Scroll bar (scroll charts):** `scrollTrackColor`, `scrollThumbColor`, `scrollTrackBorderColor`, and `scrollThumbBorderColor`.
+  - **Multi-axis line:** `checkBoxBgColor`, `checkBoxBorderColor`, `checkBoxCheckColor`, `checkBoxBorderThickness`, and `checkBoxRadius` style the axis checkboxes.
 
 <h4>Improvements</h4>
 
@@ -51,14 +51,14 @@ heading: Version 4.3.x
   - `showPlotBorder: 2` draws borders only between columns.
   - `valuePadding` now also moves the x-axis percent values. Set `valuePadding: 0` to keep them on the axis.
   - `valueBorderPadding` now accepts separate x and y values (`x,y`).
-- `dataEmptyMessageFont`, `dataEmptyMessageFontSize` and `dataEmptyMessageColor` now style the no-data message.
+- `dataEmptyMessageFont`, `dataEmptyMessageFontSize`, and `dataEmptyMessageColor` now style the no-data message.
 - When a theme sets `messageLogColor`, the real-time message log text now uses the chart's base font color.
 - Type definitions now support theme names that contain a hyphen, such as `nova-light`.
 
 <h4>Fixes</h4>
 
-- Resolved an issue where a theme value ending in an escaped `!important` was written as `!imporant` and ignored by the browser.
+- Fixed an issue where a theme value ending in an escaped `!important` was written as `!imporant` and ignored by the browser.
 - Fixed an issue where, with several themes applied to one chart, a theme value defined as a function was overwritten by an earlier theme.
-- Resolved an issue where all map regions showed the same color when a theme supplied color stops for a map that had none of its own.
-- FusionCharts version 4.3.0 fixed errors on Marimekko, Stacked Bar, Stacked Column, Multi-axis, Drag Node and Error Scatter charts with an empty dataset or empty categories.
-- Resolved an error when moving the mouse over a Drag Node chart with no data.
+- Fixed an issue where all map regions showed the same color when a theme supplied color stops for a map that had none of its own.
+- Fixed errors in Marimekko, Stacked Bar, Stacked Column, Multi-axis, Drag Node, and Error Scatter charts with an empty dataset or empty categories.
+- Fixed the error when moving the mouse over a Drag Node chart with no data.
