@@ -35,7 +35,7 @@ heading: Release Notes
 <h4>Fixes</h4>
 
 - Resolved an issue where themes could not set the background of the date range calendar.
-- Resolved an issue where a chart without data markers failed to render with a theme that styles data markers.
+- Fixed an issue where a chart without data markers failed to render with a theme that styles data markers.
 - Resolved a `y: NaN` console error that appeared while the date range popup was open.
 
 <h2 class="sub-heading">Version 2.9.11</h2>
