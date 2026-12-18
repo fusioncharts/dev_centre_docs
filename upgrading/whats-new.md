@@ -10,15 +10,15 @@ This section is for users using the previous version of FusionCharts in their ap
 
 This release introduces two new themes, Modern Light and Modern Dark. These themes provide a contemporary visual experience aligned with the current design trends.
 
-The new themes consistently apply updated colors, typography, and visual styling across supported chart components. Users can choose either Modern Light or Modern Dark for an updated look and feel. Apply the new themes to your charts by using 'nova-light' or 'nova-dark'.
+The new themes consistently apply updated colors, typography, and visual styling across supported chart components. Users can choose either Modern Light or Modern Dark for an updated look and feel. Apply the new themes to your charts by using `nova-light` or `nova-dark`.
 
-Use the new 'colorScheme' chart attribute to switch between the light and dark themes.
+Use the new `colorScheme` chart attribute to switch between the light and dark themes.
 
 > Note: The Modern Light and Modern Dark themes will be available across both products.  
 
 ## New `plotHoverBrightness` Attribute
 
-FusionCharts version 4.3.3 introduces the 'plotHoverBrightness' attribute, which brightens chart plots when you hover over values.
+FusionCharts version 4.3.0 introduces the `plotHoverBrightness` attribute, which brightens chart plots when you hover over values.
 
 This addition is available for column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, maps, cylinder, and thermometer charts. 
 
