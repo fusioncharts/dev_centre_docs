@@ -23,6 +23,8 @@ FusionCharts Suite XT ships with the following predefined themes:
 * `ocean`
 * `carbon`
 * `umber` (since v3.13.5)
+* `nova-light` (since v4.3.0)
+* `nova-dark` (since v4.3.0)
 
 A Column 2D chart showcasing the 6 themes mentioned above is given below:
 
