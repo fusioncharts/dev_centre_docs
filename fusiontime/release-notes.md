@@ -4,35 +4,120 @@ description: Stay updated with the latest FusionTime features! Read the release 
 heading: Release Notes
 ---
 
-<h2 class="sub-heading">Version TBD</h2>
+<h2 class="sub-heading">Version 2.9.12</h2>
 
 <p class="release-date">22nd December, 2026</p>
 
 <h4>New Features</h4>
 
-FusionTime version TBD adds style options for the chart and its components:
-
-- **Chart:** `borderRadius` rounds the chart corners.
-- **Axes:** `xAxis.style.line` styles the x-axis line, and `yAxis[].titleMaxLines` sets the maximum number of lines for a y-axis title.
-- **Navigator:**
+- FusionTime 2.9.12 ships with FusionCharts 4.3.0 and supports the new nova-light and nova-dark themes. Apply them with theme: 'nova-light' or theme: 'nova-dark', or set theme: 'nova' with colorScheme: 'light' or 'dark' to switch between them.
+- Added `borderRadius` chart attribute, which rounds the chart corners.
+- FusionTime 2.9.12 adds `xAxis.style.line`to style the x-axis line, and `yAxis[].titleMaxLines` sets the maximum number of lines for a y-axis title.
+- Added **Navigator** style options:
     - `navigator.window.style` adds a `mask-outside` style for the area outside the selected window.
     - `navigator.plotConfig` configures the plots shown in the navigator.
     - `navigator.scrollbar.height` sets the scroll bar height.
-    - `navigator.xAxis.style` styles the navigator's x-axis.
-- **Tooltip:** `tooltip.style` adds the `label`, `value`, `series`, `total-label`, `total-value`, and `dimmed` styles.
-- **Crossline:** `crossline.style` adds a `vertical-band` style.
-- **Range selector:** added a `button-underline` style for the selector buttons.
-- **Candlestick:** the `bull-wick` and `bear-wick` styles now support opacity, and `plotConfig.candlestick.style.volume.fill` sets the color of the volume bars.
+    - `navigator.xAxis.style` styles the navigator's x-axis labels.
+- FusionTime 2.9.12 added **Tooltip** options: tooltip.style.label, tooltip.style.value, tooltip.style.series, tooltip.style['total-label'], tooltip.style['total-value'] and tooltip.style.dimmed.
+- Added `crossline.style['vertical-band']` to draw a band over the hovered category.
+- Added `extensions.standardRangeSelector.style['button-underline']` to style the line under the active range button.
+- FusionTime added candlestick options: `plotConfig.candlestick.style['bull-wick']` and `['bear-wick']` for the wick opacity, and `plotConfig.candlestick.style.volume.fill` for one volume color in the plot, navigator, legend and tooltip.
+- FusionTime 2.9.12 added `yAxis[].titleMaxLines` so a long y-axis title wraps to that many lines without overlapping the axis labels.
+- FusionTime now supports the `legendItemGap` chart attribute to set the space between legend items.
 
 <h4>Improvements</h4>
 
-- `tooltip.style.header` now applies, so the `fusion`, `candy`, `umber`, and `gammel` themes show their tooltip header styles. The chart border is now drawn fully inside the chart.
+- FusionTime 2.9.12 now draws a filter: 'brightness(N%)' set in any style as an SVG filter, so it works in every browser, for example, a brighter hover with plot:hover.
+- FusionTime now applies `tooltip.style.header`. The fusion, candy, umber and gammel themes show their tooltip header styles.
+- FusionTime now draws a chart border set in `chart.style.background` inside the chart, as in the CSS box model. Previously, half of the border was cut off at the edge.
+- FusionTime now shows the x-axis line for a chart that already sets xAxis.style.line. Previously, the style had no effect.
 
 <h4>Fixes</h4>
 
 - Resolved an issue where themes could not set the background of the date range calendar.
 - Resolved an issue where a chart without data markers failed to render with a theme that styles data markers.
 - Resolved a `y: NaN` console error that appeared while the date range popup was open.
+
+<h2 class="sub-heading">Version 2.9.11</h2>
+
+<p class="release-date">30th September, 2026</p>
+
+<h4>Improvements</h4>
+
+- FusionTime 2.9.11 is a maintenance release that ships with FusionCharts 4.2.3. It has no changes to FusionTime charts.
+
+<h2 class="sub-heading">Version 2.9.10</h2>
+
+<p class="release-date">1st April, 2026</p>
+
+<h4>Improvements</h4>
+
+- FusionTime 2.9.10 is a maintenance release that ships with FusionCharts 4.2.2. It has no changes to FusionTime charts.
+
+<h2 class="sub-heading">Version 2.9.9</h2>
+
+<p class="release-date">27th January, 2026</p>
+
+<h4>Improvements</h4>
+
+- FusionTime 2.9.9 ships with FusionCharts 4.2.1 and introduces the `maxPadding`, `minPadding`, and `strictPadding` attributes on the y-axis to configure **Axis Domain Padding**. `maxPadding` and `minPadding` set the padding as a percentage of the data range. When `strictPadding` is enabled, the chart renders with the exact **minimum** and **maximum** values set on the axis. Default auto-padding behavior remains unchanged for all other cases.
+
+<h2 class="sub-heading">Version 2.9.8</h2>
+
+<p class="release-date">5th September, 2025</p>
+
+<h4>Improvements</h4>
+
+- FusionTime 2.9.8 ships with FusionCharts 4.2.0 and extends multilingual support beyond the SRS components. The time axis labels, the crossline and tooltip dates, the time navigator labels and the navigator scroll bar tooltip now follow the chart's language.
+- FusionTime 2.9.8 added **Catalan** to the supported languages, alongside English, Spanish, French, German, Italian, and Portuguese.
+
+<h2 class="sub-heading">Version 2.9.6</h2>
+
+<p class="release-date">20th November, 2024</p>
+
+<h4>Fixes</h4>
+
+- FusionTime 2.9.6 ships with FusionCharts 4.1.2 and resolves an issue where the legend text style broke when legend items were set without `legendTextStyle`, or with only some of its properties. Properties that are not set now fall back to the default legend style.
+
+<h2 class="sub-heading">Version 2.9.5</h2>
+
+<p class="release-date">13th November, 2024</p>
+
+<h4>Improvements</h4>
+
+- FusionTime 2.9.5 is a maintenance release that ships with FusionCharts 4.1.1. It has no changes to FusionTime charts.
+
+<h2 class="sub-heading">Version 2.9.4</h2>
+
+<p class="release-date">11th November, 2024</p>
+
+<h4>New Features</h4>
+
+- FusionTime 2.9.4 ships with FusionCharts 4.1.0 and adds two objects to the legend items, `legendTextStyle` and `legendSymbolStyle`, to style the legend text and symbol.
+- FusionTime added a new key as an array object `customAggregatorData`, with the object parameters `aggregatorFunctionName` and `aggregatorFunction`, to register **Custom Aggregation** functions.
+- FusionTime added the `alwaysVisible` attribute to the reference line configuration in the `dataSource` object to keep the reference line visible always, or only on hover.
+
+<h4>Fixes</h4>
+
+- Resolved an issue where the **Data Marker** was incorrectly positioned. FusionTime now finds the marker's data point by time instead of by index.
+- Fixed the **Content Security Policy (CSP) Compatibility** issues for `style-src` in FusionTime. The tooltip, the plots and the time markers no longer use inline styles.
+- Enhanced **Content Security Policy (CSP)** compatibility for `require-trusted-types-for 'script'`. The standard and custom range selectors now insert their content through a trusted policy.
+
+<h2 class="sub-heading">Version 2.9.3</h2>
+
+<p class="release-date">2nd July, 2024</p>
+
+<h4>Improvements</h4>
+
+- FusionTime 2.9.3 is a maintenance release that ships with FusionCharts 4.0.2. It has no changes to FusionTime charts.
+
+<h2 class="sub-heading">Version 2.9.2</h2>
+
+<p class="release-date">28th June, 2024</p>
+
+<h4>Improvements</h4>
+
+- FusionTime 2.9.2 is a maintenance release that ships with FusionCharts 4.0.1. It has no changes to FusionTime charts.
 
 <h2 class="sub-heading">Version 2.9.1</h2>
 
