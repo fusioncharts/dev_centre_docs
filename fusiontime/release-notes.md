@@ -10,24 +10,23 @@ heading: Release Notes
 
 <h4>New Features</h4>
 
-- FusionTime 2.9.12 ships with FusionCharts 4.3.0 and supports the new **nova-light** and **nova-dark** themes. Apply them with theme: 'nova-light' or theme: 'nova-dark', or set theme: 'nova' with colorScheme: 'light' or 'dark' to switch between them.
+- FusionTime 2.9.12 ships with FusionCharts 4.3.0 and supports the new **nova-light** and **nova-dark** themes. Apply them with theme: 'nova-light' or theme: 'nova-dark', or set theme: 'nova' with `colorScheme: 'light'` or 'dark' to switch between them.
 - Added `borderRadius` chart attribute, which rounds the chart corners.
-- FusionTime 2.9.12 adds `xAxis.style.line`to style the x-axis line, and `yAxis[].titleMaxLines` sets the maximum number of lines for a y-axis title.
+- FusionTime 2.9.12 adds `xAxis.style.line` to style the x-axis line, and `yAxis[].titleMaxLines` sets the maximum number of lines for a y-axis title.
 - Added **Navigator** style options:
     - `navigator.window.style` adds a `mask-outside` style for the area outside the selected window.
     - `navigator.plotConfig` configures the plots shown in the navigator.
     - `navigator.scrollbar.height` sets the scroll bar height.
     - `navigator.xAxis.style` styles the navigator's x-axis labels.
-- FusionTime 2.9.12 added **Tooltip** options: tooltip.style.label, tooltip.style.value, tooltip.style.series, tooltip.style['total-label'], tooltip.style['total-value'] and tooltip.style.dimmed.
+- FusionTime 2.9.12 added **Tooltip** options: `tooltip.style.label`, `tooltip.style.value`, `tooltip.style.series`, `tooltip.style['total-label']`, `tooltip.style['total-value']` and `tooltip.style.dimmed`.
 - Added `crossline.style['vertical-band']` to draw a band over the hovered category.
 - Added `extensions.standardRangeSelector.style['button-underline']` to style the line under the active range button.
 - FusionTime added candlestick options: `plotConfig.candlestick.style['bull-wick']` and `['bear-wick']` for the wick opacity, and `plotConfig.candlestick.style.volume.fill` for one volume color in the plot, navigator, legend and tooltip.
-- FusionTime 2.9.12 added `yAxis[].titleMaxLines` so a long y-axis title wraps to that many lines without overlapping the axis labels.
 - FusionTime now supports the `legendItemGap` chart attribute to set the space between legend items.
 
 <h4>Improvements</h4>
 
-- FusionTime 2.9.12 now draws a filter: 'brightness(N%)' set in any style as an SVG filter, so it works in every browser, for example, a brighter hover with plot:hover.
+- FusionTime 2.9.12 now draws a filter: `brightness(N%)` set in any style as an SVG filter, so it works in every browser, for example, a brighter hover with `plot:hover`.
 - FusionTime now applies `tooltip.style.header`. The fusion, candy, umber and gammel themes show their tooltip header styles.
 - FusionTime now draws a chart border set in `chart.style.background` inside the chart, as in the CSS box model. Previously, half of the border was cut off at the edge.
 - FusionTime now shows the x-axis line for a chart that already sets xAxis.style.line. Previously, the style had no effect.
