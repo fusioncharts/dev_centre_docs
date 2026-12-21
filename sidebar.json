@@ -1906,7 +1906,7 @@
             "visibility": false
           },
           {
-            "title": "Upgrade to v4.2.3",
+            "title": "Upgrade to v4.3.0",
             "children": [
               {
                 "title": "Changelog",
@@ -1959,6 +1959,10 @@
       {
         "title": "Release Notes",
         "children": [
+          {
+            "title": "v4.2.x",
+            "path": "/upgrading/version-history/version-4-2-X"
+          },
           {
             "title": "v4.1.x",
             "path": "/upgrading/version-history/version-4-1-X"
