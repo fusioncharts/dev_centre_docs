@@ -10,7 +10,7 @@ FusionCharts v4.3.0 adds new themes, new attributes, and fixes. Most changes app
 
 <h4>Marimekko Chart Enhancements </h4> 
 
-- **Summary:** FusionCharts enhanced the Marimekko chart by adding the following attributes: `showPlotBorder: 2`, and with new behavior for `valuePadding`, and `valueBorderPadding`.
+- **Summary:** FusionCharts enhanced the Marimekko chart with `showPlotBorder: 2`, and with new behavior for `valuePadding` and `valueBorderPadding`.
    - `showPlotBorder: 2`: draws borders only between columns.
    - `valueBorderPadding`: accepts separate x and y values (`x,y`).
 - **Before:** `valuePadding` did not move the x-axis percent values. 
