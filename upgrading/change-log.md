@@ -44,6 +44,8 @@ heading: Version 4.3.x
   - **Scroll bar (scroll charts):** `scrollTrackColor`, `scrollThumbColor`, `scrollTrackBorderColor`, and `scrollThumbBorderColor`.
   - **Multi-axis line:** `checkBoxBgColor`, `checkBoxBorderColor`, `checkBoxCheckColor`, `checkBoxBorderThickness`, and `checkBoxRadius` style the axis checkboxes.
 
+> Note: All new attributes are optional, so existing charts keep working without changes. The Modern Light and Modern Dark themes require FusionCharts 4.3.0 or later.
+
 <h4>Improvements</h4>
 
 - `borderRadius` now follows the CSS box model. The background and background image are rounded and clipped, with or without a border. Maps keep the earlier behavior.
@@ -62,5 +64,3 @@ heading: Version 4.3.x
 - Fixed an issue where all map regions showed the same color when a theme supplied color stops for a map that had none of its own.
 - Fixed errors in Marimekko, Stacked Bar, Stacked Column, Multi-axis, Drag Node, and Error Scatter charts with an empty dataset or empty categories.
 - Fixed the error when moving the mouse over a Drag Node chart with no data.
-
-> Note: All new attributes are optional, so existing charts keep working without changes. The Modern Light and Modern Dark themes require FusionCharts 4.3.0 or later.
