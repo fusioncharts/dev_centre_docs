@@ -4,32 +4,46 @@ description: This section talks about the change in behavior of the charts with 
 heading: Changed Behavior
 ---
 
-<h2>Overview</h2>
+<h2>Overview</h2> 
 
-FusionCharts v4.2.x introduces a range of new features and enhancements designed to improve functionality, accessibility, and security. Some of these updates may change existing behaviors within the platform. Please review the details below to understand how these adjustments might impact your workflows.
+FusionCharts v4.3.0 adds new themes, new attributes, and fixes. Most changes apply only when you use them, and other changes affect existing charts. Please review the details below to understand how these adjustments might impact your workflows. 
 
-<h4>The "ignoredepthforlineplots" Attribute </h4>
+<h4>Marimekko Chart Enhancements </h4> 
 
-- **Summary:** FusionCharts implemented the `ignoredepthforlineplots` attribute to prevent inconsistencies when displaying plotted values. 
-- **Impact:** This issue affected the `mscolumn3dlinedy` and `stackedcolumn3dlinedy` chart types. The problem arose when switching from a 3D to a 2D line.
-- **Example:**
-  - **Before:** The line plot’s data value was not correctly aligned with the y-axis for the same value.
-  - **After:** For both graphs, the plot’s value matches the axis value on 3D and 2D lines. 
+- **Summary:** FusionCharts enhanced the Marimekko chart with `showPlotBorder: 2`, and with new behavior for `valuePadding` and `valueBorderPadding`.
+   - `showPlotBorder: 2`: draws borders only between columns.
+   - `valueBorderPadding`: accepts separate x and y values (`x,y`).
+- **Before:** `valuePadding` did not move the x-axis percent values. 
+- **After:** `valuePadding` now lifts the x-axis percent values above the axis by that number of pixels. 
+- **What to Check:** If your Marimekko charts set `valuePadding`, set `valuePadding: 0` to keep the percent values on the axis.  
+
+<h4>Theme Enhancements </h4> 
+
+- **Summary:** FusionCharts introduced two new themes, Nova Light and Nova Dark. Some theme values the chart previously ignored now apply.   
+- **Before:** The chart wrote a theme value that ends in an escaped `!important` (`'\\!important'` in a JavaScript string) as `!imporant`. The browser ignored the value. With several themes on one chart, an earlier theme overwrote a theme value defined as a function. 
+- **After:** The escaped `!important` gets to the CSS. Theme values defined as functions follow the theme order. Charts with one theme, or with only themes written as objects, do not change.
+- **What to Check:** If a custom theme uses the escaped `!important`, check the result. The chart removes the space before the escape in all values and text. For example, a caption that ends in the escape shows `Totals!important`.
     
-<h4>Inverse Y-axis on Scatter and Bubble Charts </h4>
+<h4>Rounded Chart Corners (borderRadius) </h4>
 
-- **Summary:** FusionCharts now supports inverting the y-axis on Scatter and Bubble Charts. This facilitates users in spotting trends or patterns from a different perspective using the `reverseyaxis` attribute.
-- **Impact:** Users can now more easily control how data is displayed, especially for datasets with descending values or negative/positive axes.
-- **What to Check:** Test both axes for your graphics; this way, you can see which one is preferable for displaying the information and data corresponding to your project.
-    
-<h4>Enhancements and Improved Performance for Maps</h4>
+- **Summary:** The `borderRadius` attribute follows the CSS box model. The radius is the outer edge of the chart. The background and `bgImage` are rounded and clipped to it, with `showBorder` on or off. 
+- **Before:** In previous versions, the radius was measured at the center of the border. 
+- **After:** Now with a thick border, the curve is a little tighter, and charts without `borderRadius` do not change. Maps keep the earlier `canvasBorderRadius` behavior. 
 
-- **Summary:** FusionCharts 4.2 enhanced the performance in Maps, focusing on Color Range and hover effects.
-- **Impact:** Maps display more accurate color ranges and consistent hover interactions, improving both data visualization and interactivity.
-- **What to Check:** Verify that maps correctly apply configured Color Ranges and that markers respond properly to hover effects, even when multiple markers are close together. 
-    
-<h4>Feedback and Support</h4>
+<h4>No-Data Message Style </h4>
 
-If you encounter any unexpected behavior or have questions about these changes, please reach out to our support team or visit the FusionCharts [support page](https://www.fusioncharts.com/contact-support).
+- **Before:** Previously, `dataEmptyMessageFont`, `dataEmptyMessageFontSize`, and `dataEmptyMessageColor` had no effect. 
+- **After:** Now, if a chart or a theme sets any of them, the no-data message shows that style. 
 
-For additional details, kindly refer to our [Changelog](https://www.fusioncharts.com/dev/upgrading/change-log/), and [What’s New page](https://www.fusioncharts.com/dev/upgrading/whats-new).
+<h4>FusionTime Charts </h4> 
+
+- **Summary:** FusionTime 2.9.12 now applies some style settings that it ignored before. Charts that use these settings look different.
+   - `tooltip.style.header` now applies. The `fusion`, `candy`, `umber`, and `gammel` themes set a header style, so their tooltip header changes. For example, it is SemiBold in the `fusion` theme.
+   - A chart border set in `chart.style.background` is now inside the chart. Before, the edge cut off half of the border.
+   - If a chart sets `xAxis.style.line`, the x-axis line now shows.
+
+<h4>Feedback and Support </h4>
+
+If you encounter any unexpected behavior or have questions about these changes, contact our support team or visit the FusionCharts [support page](https://www.fusioncharts.com/contact-support).
+
+For additional details, kindly refer to our [Changelog](https://www.fusioncharts.com/dev/upgrading/change-log/) and [What’s New page](https://www.fusioncharts.com/dev/upgrading/whats-new).
