@@ -8,9 +8,9 @@ heading: Changed Behavior
 
 FusionCharts v4.3.0 introduces a range of new features and enhancements designed to improve functionality, accessibility, and security. Some of these updates may change existing behaviors within the platform. Please review the details below to understand how these adjustments might impact your workflows. 
 
-<h4>Marimeko Chart Enhancements </h4> 
+<h4>Marimekko Chart Enhancements </h4> 
 
-- **Summary:** FusionCharts enhanced the Marimeko chart by adding the following attributes: `showPlotBorder: 2`, `valuePadding`, and `valueBorderPadding`. 
+- **Summary:** FusionCharts enhanced the Marimekko chart by adding the following attributes: `showPlotBorder: 2`, `valuePadding`, and `valueBorderPadding`. 
 - **Impact:** Users can now draw a border line between columns using the `showPlotBorder: 2` attribute. Or use `valueBorderPadding` to add specific separate values for the x- and y-axes.   
 
 <h4>Theme Enhancements </h4> 
@@ -24,4 +24,4 @@ FusionCharts v4.3.0 introduces a range of new features and enhancements designed
 
 If you encounter any unexpected behavior or have questions about these changes, please reach out to our support team or visit the FusionCharts [support page](https://www.fusioncharts.com/contact-support).
 
-For additional details, kindly refer to our [Changelog](https://www.fusioncharts.com/dev/upgrading/change-log/), and [What’s New page](https://www.fusioncharts.com/dev/upgrading/whats-new).
+For additional details, kindly refer to our [Changelog](https://www.fusioncharts.com/dev/upgrading/change-log/) and [What’s New page](https://www.fusioncharts.com/dev/upgrading/whats-new).
