@@ -6,22 +6,37 @@ heading: Changed Behavior
 
 <h2>Overview</h2> 
 
-FusionCharts v4.3.0 introduces a range of new features and enhancements designed to improve functionality, accessibility, and security. Some of these updates may change existing behaviors within the platform. Please review the details below to understand how these adjustments might impact your workflows. 
+FusionCharts v4.3.0 adds new themes, new attributes, and fixes. Most changes apply only when you use them, and other changes affect existing charts. Please review the details below to understand how these adjustments might impact your workflows. 
 
 <h4>Marimekko Chart Enhancements </h4> 
 
-- **Summary:** FusionCharts enhanced the Marimekko chart by adding the following attributes: `showPlotBorder: 2`, `valuePadding`, and `valueBorderPadding`. 
-- **Impact:** Users can now draw a border line between columns using the `showPlotBorder: 2` attribute. Or use `valueBorderPadding` to add specific separate values for the x- and y-axes.   
+- **Summary:** FusionCharts enhanced the Marimekko chart by adding the following attributes: `showPlotBorder: 2`, `valuePadding`, and `valueBorderPadding`.
+   - `showPlotBorder: 2`: draws borders only between columns.
+   - `valuePadding`: accepts separate x and y values (x,y).
+- **Before:** `valuePadding` did not move the x-axis percent values. 
+- **After:** `valuePadding` now lifts the x-axis percent values above the axis by that number of pixels. 
+- **What to Check:** Users can now set `valuePadding: 0` to keep the percent value on the axis.  
 
 <h4>Theme Enhancements </h4> 
 
-- **Summary:** FusionCharts introduced new themes (Modern Light and Modern Dark) and enhanced existing themes' behavior. 
-- **Impact:** Due to minor issues, some themes were not rendering properly or had minor issues upon use.   
-- **Before:** Theme values ending in an escaped `!important` were ignored by the browser. Additionally, if several themes were applied to one chart, a theme value defined as a function was overwritten by an earlier theme. 
-- **After:** Theme values are no longer ignored by the browser, and theme values defined as functions are no longer overwritten by earlier themes.
+- **Summary:** FusionCharts introduced two new themes, Modern Light and Modern Dark. Some theme values the chart previously ignored now apply.   
+- **Before:** The chart wrote a theme value that ends in an escaped `!important ('\\!important'` in a JavaScript string) as `!imporant`. The browser ignored the value. With several themes on one chart, an earlier theme overwrote a theme value defined as a function. 
+- **After:** The escaped `!important` gets to the CSS. Theme values defined as functions follow the theme order. Charts with one theme, or with only themes written as objects, do not change.
+- **What to Check:** If a custom theme uses the escaped !important, check the result. The chart removes the space before the escape in all values and text. For example, a caption that ends in the escape shows `Totals!important`.
     
+<h4>Rounded Chart Corners (borderRadius)<h4> 
+
+- **Summary:** The ` borderRadius` attribute follows the CSS box model. The radius is the outer range of the chart. The background and `bgImage` are rounded and clipped to it, with `showBorder` on or off. 
+- **Before:** In previous versions, the radius was measured at the center of the border. 
+- **After:** Now with a thick border, the curve is a little tighter, and charts without `borderRadius` do not change. Maps keep the earlier `canvasBorderRadius` behavior. 
+
+<h4>No-Data Message Style<h4> 
+
+- **Before:** Previously, `dataEmptyMessageFont`, `dataEmptyMessageFontSize`, and `dataEmptyMessageColor` had no effect. 
+- **After:** Now, if a chart or a theme sets any of them, the no-data message shows that style. 
+
 <h4>Feedback and Support</h4>
 
-If you encounter any unexpected behavior or have questions about these changes, please reach out to our support team or visit the FusionCharts [support page](https://www.fusioncharts.com/contact-support).
+If you encounter any unexpected behavior or have questions about these changes, contact our support team or visit the FusionCharts [support page](https://www.fusioncharts.com/contact-support).
 
 For additional details, kindly refer to our [Changelog](https://www.fusioncharts.com/dev/upgrading/change-log/) and [What’s New page](https://www.fusioncharts.com/dev/upgrading/whats-new).
