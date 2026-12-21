@@ -24,13 +24,13 @@ heading: Version 4.3.x
   - `legendItemGap`, `legendItemFlow`, `legendIconTextGap` and `legendRowAlignment`. `legendItemGap` also works in FusionTime.
   - `legendItemBgAlpha` for Box and Whisker charts.
 - Added numeric font weights (100 to 900) for `captionFontWeight`, `subCaptionFontWeight`, `axisNameFontWeight`, `labelFontWeight`, `legendItemFontWeight` and `legendCaptionFontWeight`.
-- Added no-data message attributes: `dataEmptyMessageFontBold` and `dataEmptyMessageShowBackground` style the message, and `dataEmptyMessageOnEmptySeries` shows it when every series is empty.
+- Added no-data message attributes: `dataEmptyMessageFontBold` and `dataEmptyMessageShowBackground` style the message, and `dataEmptyMessageOnEmptySeries` shows it when every series is empty. `dataEmptyMessageOnEmptySeries` does not apply to charts with annotations or to **Drag Node** charts.
 - FusionCharts 4.3.0 introduces the following new color and fill attributes:
   - **Waterfall 2D:** `sumColor` and `sumHoverColor` set the color of the sum column and its hover color.
-  - **Candlestick:** `vPlotFillColor`, `vPlotFillAlpha`, `wickAlpha` and `wickColorSource`.
+  - **Candlestick:** `vPlotFillColor`, `vPlotFillAlpha`, `wickAlpha` and `wickColorSource` (volume plot, wicks).
   - **Treemap and Sunburst:** `usePaletteForChildren` applies palette colors to child nodes.
   - **Radial Bar:** `cyclePaletteColors` cycles through the palette colors.
-  - **Sparkline:** `highLowBracketColor`.
+  - **Sparkline:** `highLowBracketColor` (high and low brackets).
   - **LED gauges (HLED and VLED):** `ledUnlitColor`, `ledUnlitAlpha` and `ledGapColor` style unlit segments and gaps.
 - FusionCharts 4.3.0 adds style and border attributes to the following charts:
   - **Gauges (Cylinder, Thermometer, HLED and VLED):** `useFlatGaugeFill` gives gauges a flat look.
@@ -50,10 +50,11 @@ heading: Version 4.3.x
 
 <h4>Improvements</h4>
 
-- `borderRadius` now follows the CSS box model. The background and background image are rounded and clipped, with or without a border. Maps keep the earlier behavior.
+- Upgraded the bundled **DOMPurify** from **3.4.16** to **3.5.0**, which resolves security advisories reported against 3.4.16.
+- `borderRadius` now follows the CSS box model. The background and background image are rounded and clipped, with or without a border. Maps keep the earlier behavior. For additional details, refer to the [Changed Behavior](https://www.fusioncharts.com/dev/upgrading/changed-behavior/) page.
 - Improved Marimekko charts:
   - `showPlotBorder: 2` draws borders only between columns.
-  - `valuePadding` now also moves the x-axis percent values. Set `valuePadding: 0` to keep them on the axis.
+  - `valuePadding` now also lifts the x-axis percent values above the axis. Set `valuePadding: 0` to keep them on the axis.
   - `valueBorderPadding` now accepts separate x and y values (`x,y`).
 - `dataEmptyMessageFont`, `dataEmptyMessageFontSize`, and `dataEmptyMessageColor` now style the no-data message.
 - When a theme sets `messageLogColor`, the real-time message log text now uses the chart's base font color.
