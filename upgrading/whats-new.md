@@ -8,7 +8,7 @@ This section is for users using the previous version of FusionCharts in their ap
 
 ## New Modern Themes
 
-This release introduces two new themes, `**nova-light**` and `**nova-dark**`. These themes provide a contemporary visual experience aligned with the current design trends.	  
+This release introduces two new themes, `nova-light` and `nova-dark`. These themes provide a contemporary visual experience aligned with the current design trends.	  
 
 The new themes consistently apply updated colors, typography, and visual styling across supported chart components. Users can choose either Nova Light or Nova Dark for an updated look and feel. Apply the new themes to your charts by using `nova-light` or `nova-dark`. 
 
