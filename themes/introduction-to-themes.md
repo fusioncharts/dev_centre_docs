@@ -26,7 +26,7 @@ FusionCharts Suite XT ships with the following predefined themes:
 * `nova-light` (since v4.3.0)
 * `nova-dark` (since v4.3.0)
 
-A Column 2D chart showcases 6 themes mentioned above:
+A Column 2D chart showcases some of the themes mentioned above:
 
 {% embed_all themes-introduction-to-themes-example-1.js %}
 
