@@ -22,7 +22,7 @@ Include each theme file after `fusioncharts.js`, as for other themes:
 <script type="text/javascript" src="js/themes/fusioncharts.theme.nova-dark.js"></script>
 ```
 
-> Note: The Modern Light and Modern Dark themes are available across FusionCharts, FusionTime, and maps. They need FusionCharts 4.3.0 or later.
+> Note: The Nova Light and Nova Dark themes are available across FusionCharts, FusionTime, and maps. They need FusionCharts 4.3.0 or later.
 
 ## New `plotHoverBrightness` Attribute
 
