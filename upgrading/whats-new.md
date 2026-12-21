@@ -28,6 +28,6 @@ Include each theme file after `fusioncharts.js`, as for other themes:
 
 FusionCharts version 4.3.0 introduces the `plotHoverBrightness` attribute, which brightens chart plots when you hover over values. Set the brightness as a percentage, as CSS `brightness()` does. For example, `plotHoverBrightness: '108'` makes the hovered plot 8% brighter. A hover color that you set still takes priority.
 
-This addition is available for column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, maps, cylinder, and thermometer charts, and maps. 
+This addition is available for column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, cylinder, and thermometer charts, and maps. 
 
 For all new attributes in this release, see the [Changelog](https://www.fusioncharts.com/dev/upgrading/change-log/).
