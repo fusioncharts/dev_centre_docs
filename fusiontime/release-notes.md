@@ -63,7 +63,7 @@ heading: Release Notes
 
 <h4>Improvements</h4>
 
-- FusionTime 2.9.9 ships with FusionCharts 4.2.1 and introduces the `maxPadding`, `minPadding`, and `strictPadding` attributes on the y-axis to configure **Axis Domain Padding**. `maxPadding` and `minPadding` apply only with `strictPadding` and set the padding for the highest or lowest data value. When `strictPadding` is enabled, the chart renders with the exact **minimum** and **maximum** values set on the axis. Default auto-padding behavior remains unchanged for all other cases.
+- FusionTime 2.9.9 ships with FusionCharts 4.2.1 and introduces the `maxPadding`, `minPadding`, and `strictPadding` attributes on the y-axis to configure **Axis Domain Padding**. `maxPadding` and `minPadding` apply only with `strictPadding` and set the padding as a percentage of the highest or lowest data value. When `strictPadding` is enabled, the chart renders with the exact **minimum** and **maximum** values set on the axis. Default auto-padding behavior remains unchanged for all other cases.
 
 <h2 class="sub-heading">Version 2.9.8</h2>
 
