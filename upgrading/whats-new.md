@@ -12,7 +12,7 @@ This release introduces two new themes, `nova-light` and `nova-dark`. These them
 
 The new themes consistently apply updated colors, typography, and visual styling across supported chart components. Users can choose either **Nova Light** or **Nova Dark** for an updated look and feel. Apply the new themes to your charts by using `nova-light` or `nova-dark`. 
 
-The new chart attribute `colorScheme` switches between light and dark. Set `theme: 'nova'` and `colorScheme: 'light'` or `'dark'`. Without `colorScheme`, `nova` uses `light`. To switch a rendered chart, call `chart.setChartAttribute('colorScheme', 'dark')`. You do not need to recreate the chart. To switch, include both **Nova** theme files.
+The new chart attribute `colorScheme` switches between light and dark. Set `theme: 'nova'` and `colorScheme: 'light'` or `'dark'`. Without `colorScheme`, `nova` uses `light`. To switch a rendered chart, call `chart.setChartAttribute('colorScheme', 'dark')`. You do not need to recreate the chart. To switch, include both **Nova** theme files (`fusioncharts.theme.nova-light.js` and `fusioncharts.theme.nova-dark.js`).
 
 Include each theme file after `fusioncharts.js`, as for other themes:
 
