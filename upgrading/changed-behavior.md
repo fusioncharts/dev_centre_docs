@@ -11,17 +11,13 @@ FusionCharts v4.3.0 introduces a range of new features and enhancements designed
 <h4>Marimeko Chart Enhancements </h4> 
 
 - **Summary:** FusionCharts enhanced the Marimeko chart by adding the following attributes: `showPlotBorder: 2`, `valuePadding`, and `valueBorderPadding`. 
-
 - **Impact:** Users can now draw a border line between columns using the `showPlotBorder: 2` attribute. Or use `valueBorderPadding` to add specific separate values for the x- and y-axes.   
 
 <h4>Theme Enhancements </h4> 
 
 - **Summary:** FusionCharts introduced new themes (Modern Light and Modern Dark) and enhanced existing themes' behavior. 
-
 - **Impact:** Due to minor issues, some themes were not rendering properly or had minor issues upon use.   
-
 - **Before:** Theme values ending in an escaped `!important` were ignored by the browser. Additionally, if several themes were applied to one chart, a theme value defined as a function was overwritten by an earlier theme. 
-
 - **After:** Theme values are no longer ignored by the browser, and theme values defined as functions are no longer overwritten by earlier themes.
     
 <h4>Feedback and Support</h4>
