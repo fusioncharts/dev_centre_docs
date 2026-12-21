@@ -21,6 +21,3 @@ Use the new `colorScheme` chart attribute to switch between the light and dark t
 FusionCharts version 4.3.0 introduces the `plotHoverBrightness` attribute, which brightens chart plots when you hover over values.
 
 This addition is available for column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, maps, cylinder, and thermometer charts. 
-
-
-These updates aim to provide a more seamless experience for improved compatibility, performance, and access to the latest features across all platforms.
