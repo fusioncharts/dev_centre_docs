@@ -4,7 +4,7 @@ description: This section discusses the new features introduced in the latest ve
 heading: What's New
 ---
 
-This section is for users using the previous version of FusionCharts in their application. Here, we'll talk about the new features introduced in v4.3.x.
+This section is for users using the previous version of FusionCharts in their application. Here, we'll talk about the new features introduced in v4.3.0.
 
 ## New Nova Themes
 
@@ -26,8 +26,8 @@ Include each theme file after `fusioncharts.js`, as for other themes:
 
 ## New `plotHoverBrightness` Attribute
 
-FusionCharts version 4.3.0 introduces the `plotHoverBrightness` attribute, which brightens chart plots when you hover over values. Set the brightness as a percentage, as CSS `brightness()` does. For example, `plotHoverBrightness: '108'` makes the hovered plot 8% brighter.
+FusionCharts version 4.3.0 introduces the `plotHoverBrightness` attribute, which brightens chart plots when you hover over values. Set the brightness as a percentage, as CSS `brightness()` does. For example, `plotHoverBrightness: '108'` makes the hovered plot 8% brighter. A hover color that you set still takes priority.
 
-This addition is available for column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, maps, cylinder, and thermometer charts. 
+This addition is available for column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, maps, cylinder, and thermometer charts, and maps. 
 
 For all new attributes in this release, see the [Changelog](https://www.fusioncharts.com/dev/upgrading/change-log/).
