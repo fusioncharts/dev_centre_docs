@@ -22,11 +22,11 @@ Include each theme file after `fusioncharts.js`, as for other themes:
 <script type="text/javascript" src="js/themes/fusioncharts.theme.nova-dark.js"></script>
 ```
 
-> Note: The Modern Light and Modern Dark themes will be available across FusionCharts, FusionTime, and maps. They need FusionCharts 4.3.0 or later.
+> Note: The Modern Light and Modern Dark themes are available across FusionCharts, FusionTime, and maps. They need FusionCharts 4.3.0 or later.
 
 ## New `plotHoverBrightness` Attribute
 
-FusionCharts version 4.3.0 introduces the `plotHoverBrightness` attribute, which brightens chart plots when you hover over values. Set the brightness in percent, as CSS `brightness()` does. For example, `plotHoverBrightness: '108'` makes the hovered plot 8% brighter.
+FusionCharts version 4.3.0 introduces the `plotHoverBrightness` attribute, which brightens chart plots when you hover over values. Set the brightness as a percentage, as CSS `brightness()` does. For example, `plotHoverBrightness: '108'` makes the hovered plot 8% brighter.
 
 This addition is available for column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, maps, cylinder, and thermometer charts. 
 
