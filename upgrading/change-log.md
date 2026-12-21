@@ -11,8 +11,8 @@ heading: Version 4.3.x
 <h4> New Features</h4>
 
 - FusionCharts 4.3.0 introduces two new themes for all chart types, FusionTime and maps: **Nova Light** (`theme: 'nova-light'`) and **Nova Dark** (`theme: 'nova-dark'`).
-  - New chart attribute `colorScheme` switches between light and dark. Set `theme: 'nova'` and `colorScheme: 'light'` or `'dark'`. Without `colorScheme`, `nova` uses Light.
-  - To switch a rendered chart, call `chart.setChartAttribute('colorScheme', 'dark')`. You do not need to recreate the chart. Load both Nova theme files to switch.
+  - New chart attribute `colorScheme` switches between light and dark. Set `theme: 'nova'` and `colorScheme: 'light'` or `'dark'`. Without `colorScheme`, `nova` uses `light`.
+  - To switch a rendered chart, call `chart.setChartAttribute('colorScheme', 'dark')`. You do not need to recreate the chart. Load both Nova theme files to switch (`fusioncharts.theme.nova-light.js` and `fusioncharts.theme.nova-dark.js`).
 - Added tooltip styling attributes for all charts:
   - **Padding:** `toolTipPaddingX` and `toolTipPaddingY`. `toolTipPadding` now accepts 2 to 4 values in CSS order.
   - **Shadow:** `toolTipShadowColor`, `toolTipShadowAlpha`, `toolTipShadowBlur`, `toolTipShadowXOffset`, and `toolTipShadowYOffset`.
@@ -65,6 +65,6 @@ heading: Version 4.3.x
 - Fixed an issue where a theme value ending in an escaped `!important` was written as `!imporant` and ignored by the browser.
 - Fixed an issue where, with several themes applied to one chart, a theme value defined as a function was overwritten by an earlier theme.
 - Fixed an issue where all map regions showed the same color when a theme supplied color stops for a map that had none of its own.
-- Marimekko, Stacked Bar, Stacked Column, Multi-axis, Drag Node and Error Scatter charts no longer show errors with an empty dataset or empty categories.
-- A Drag Node chart with no data no longer shows an error when you move the mouse over it.
-- The `onChangeCrossLine` event no longer fires for a chart that is disposed right after the mouse leaves it.
+- Fixed an issue where Marimekko, Stacked Bar, Stacked Column, Multi-axis, Drag Node and Error Scatter charts showed errors when given an empty dataset or empty categories.
+- Fixed an issue where a Drag Node chart with no data showed an error when the mouse moved over it.
+- Fixed an issue where the `onChangeCrossLine` event fired for a chart that was disposed right after the mouse left it.
