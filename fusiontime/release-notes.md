@@ -126,7 +126,7 @@ heading: Release Notes
 
 <p class="release-date">27th June, 2024</p>
 
-<h4>Fixes</h4>
+<h4>Improvements</h4>
 
 - FusionTime 2.9.1 is a maintenance release that ships with FusionCharts 4.0.0. It has no changes to FusionTime charts.
 
