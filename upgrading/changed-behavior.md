@@ -4,29 +4,25 @@ description: This section talks about the change in behavior of the charts with 
 heading: Changed Behavior
 ---
 
-<h2>Overview</h2>
+<h2>Overview</h2> 
 
-FusionCharts v4.2.x introduces a range of new features and enhancements designed to improve functionality, accessibility, and security. Some of these updates may change existing behaviors within the platform. Please review the details below to understand how these adjustments might impact your workflows.
+FusionCharts v4.3.0 introduces a range of new features and enhancements designed to improve functionality, accessibility, and security. Some of these updates may change existing behaviors within the platform. Please review the details below to understand how these adjustments might impact your workflows. 
 
-<h4>The "ignoredepthforlineplots" Attribute </h4>
+<h4>Marimeko Chart Enhancements </h4> 
 
-- **Summary:** FusionCharts implemented the `ignoredepthforlineplots` attribute to prevent inconsistencies when displaying plotted values. 
-- **Impact:** This issue affected the `mscolumn3dlinedy` and `stackedcolumn3dlinedy` chart types. The problem arose when switching from a 3D to a 2D line.
-- **Example:**
-  - **Before:** The line plot’s data value was not correctly aligned with the y-axis for the same value.
-  - **After:** For both graphs, the plot’s value matches the axis value on 3D and 2D lines. 
-    
-<h4>Inverse Y-axis on Scatter and Bubble Charts </h4>
+- **Summary:** FusionCharts enhanced the Marimeko chart by adding the following attributes: `showPlotBorder: 2`, `valuePadding`, and `valueBorderPadding`. 
 
-- **Summary:** FusionCharts now supports inverting the y-axis on Scatter and Bubble Charts. This facilitates users in spotting trends or patterns from a different perspective using the `reverseyaxis` attribute.
-- **Impact:** Users can now more easily control how data is displayed, especially for datasets with descending values or negative/positive axes.
-- **What to Check:** Test both axes for your graphics; this way, you can see which one is preferable for displaying the information and data corresponding to your project.
-    
-<h4>Enhancements and Improved Performance for Maps</h4>
+- **Impact:** Users can now draw a border line between columns using the `showPlotBorder: 2` attribute. Or use `valueBorderPadding` to add specific separate values for the x- and y-axes.   
 
-- **Summary:** FusionCharts 4.2 enhanced the performance in Maps, focusing on Color Range and hover effects.
-- **Impact:** Maps display more accurate color ranges and consistent hover interactions, improving both data visualization and interactivity.
-- **What to Check:** Verify that maps correctly apply configured Color Ranges and that markers respond properly to hover effects, even when multiple markers are close together. 
+<h4>Theme Enhancements </h4> 
+
+- **Summary:** FusionCharts introduced new themes (Modern Light and Modern Dark) and enhanced existing themes' behavior. 
+
+- **Impact:** Due to minor issues, some themes were not rendering properly or had minor issues upon use.   
+
+- **Before:** Theme values ending in an escaped `!important` were ignored by the browser. Additionally, if several themes were applied to one chart, a theme value defined as a function was overwritten by an earlier theme. 
+
+- **After:** Theme values are no longer ignored by the browser, and theme values defined as functions are no longer overwritten by earlier themes.
     
 <h4>Feedback and Support</h4>
 
