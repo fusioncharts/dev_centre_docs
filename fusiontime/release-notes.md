@@ -10,7 +10,7 @@ heading: Release Notes
 
 <h4>New Features</h4>
 
-- FusionTime 2.9.12 ships with FusionCharts 4.3.0 and supports the new **Nova Light** (`nova-light`) and **Nova Dark** (`nova-dark`) themes. Apply them with `theme: 'nova-light'` or `theme: 'nova-dark'`, or set `theme: 'nova'` with `colorScheme: 'light'` or `colorScheme: 'dark'` to switch between them. To switch, include both Nova theme files.
+- FusionTime 2.9.12 ships with FusionCharts 4.3.0 and supports the new **Nova Light** (`nova-light`) and **Nova Dark** (`nova-dark`) themes. Apply them with `theme: 'nova-light'` or `theme: 'nova-dark'`, or set `theme: 'nova'` with `colorScheme: 'light'` or `colorScheme: 'dark'` to switch between them. To switch, include both Nova theme files (`fusioncharts.theme.nova-light.js` and `fusioncharts.theme.nova-dark.js`).
 - Added the `borderRadius` chart attribute, which rounds the chart corners.
 - FusionTime 2.9.12 adds `xAxis.style.line` to style the x-axis line, and `yAxis[].titleMaxLines` to set the maximum number of lines for a y-axis title. The axis keeps room for the wrapped title, so it does not overlap the labels.
 - Added **Navigator** style options:
