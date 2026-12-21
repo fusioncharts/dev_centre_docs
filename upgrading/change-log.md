@@ -10,7 +10,7 @@ heading: Version 4.3.x
 
 <h4> New Features</h4>
 
-- FusionCharts 4.3.0 introduces two new themes, **nova-light** and **nova-dark**, for all chart types, FusionTime and maps. Apply them with `theme: 'nova-light'` or `theme: 'nova-dark'`.
+- FusionCharts 4.3.0 introduces two new themes, **Modern Light** and **Modern Dark**, for all chart types, FusionTime and maps. Apply them with `theme: 'nova-light'` or `theme: 'nova-dark'`.
   - Use the new `colorScheme` chart attribute to switch between light and dark. Set `theme: 'nova'` with `colorScheme: 'light'` or `colorScheme: 'dark'`, or call `chart.setChartAttribute('colorScheme', 'dark')` on a rendered chart. Both Nova theme files must be loaded to switch.
 - Added tooltip styling attributes for all charts:
   - **Padding:** `toolTipPaddingX` and `toolTipPaddingY`. `toolTipPadding` now accepts 2 to 4 values in CSS order.
