@@ -4,35 +4,30 @@ description: This section discusses the new features introduced in the latest ve
 heading: What's New
 ---
 
-This section is for users using the previous version of FusionCharts in their application. Here, we'll talk about the new features introduced in v4.2.x.
+This section is for users using the previous version of FusionCharts in their application. Here, we'll talk about the new features introduced in v4.3.0.
 
-## New `ignoredepthforlineplots` Attribute
+## New Nova Themes
 
-FusionCharts version 4.2.0 introduces the `ignoredepthforlineplots` attribute, which avoids issues when plot lines should change appearance from 3D to 2D.  
+This release introduces two new themes, `nova-light` and `nova-dark`. These themes provide a contemporary visual experience aligned with the current design trends.	  
 
-This addition can be used when hiding column plots and leaving a single line plot in an `mscolumn3dlinedy` or `stackedcolumn3dlinedy` chart. The line appears as a 2D line, rather than in 3D.
+The new themes consistently apply updated colors, typography, and visual styling across supported chart components. Users can choose either **Nova Light** or **Nova Dark** for an updated look and feel. Apply the new themes to your charts by using `nova-light` or `nova-dark`. 
 
-## Inverse Y-axis for Scatter and Bubble Charts
+The new chart attribute `colorScheme` switches between light and dark. Set `theme: 'nova'` and `colorScheme: 'light'` or `'dark'`. Without `colorScheme`, `nova` uses `light`. To switch a rendered chart, call `chart.setChartAttribute('colorScheme', 'dark')`. You do not need to recreate the chart. To switch, include both **Nova** theme files (`fusioncharts.theme.nova-light.js` and `fusioncharts.theme.nova-dark.js`).
 
-FusionCharts release 4.2.0 introduces support for a new feature that allows users to invert the **X** and **Y** axes for `Scatter` and `Bubble` Charts, improving user experience and customization through the **X** and **Y** axes. Using the `reverseyaxis` attribute facilitates users in spotting trends or patterns from a different perspective.
+Include each theme file after `fusioncharts.js`, as for other themes:
 
-This feature gives users better control over data display, particularly for datasets where natural ordering, such as descending values or negative/positive axes, is important.
+```html
+<script type="text/javascript" src="js/fusioncharts.js"></script>
+<script type="text/javascript" src="js/themes/fusioncharts.theme.nova-light.js"></script>
+<script type="text/javascript" src="js/themes/fusioncharts.theme.nova-dark.js"></script>
+```
 
-## React Native WebView Improvements
+> Note: The Nova Light and Nova Dark themes are available across FusionCharts, FusionTime, and maps. They need FusionCharts 4.3.0 or later.
 
-This release added an explicit Webpack public path assignment, which, if undefined by the user, gets defined as an empty string. This ensures that the chart is rendered unaffected in **React Native WebView** across all mobile platforms. 
+## New `plotHoverBrightness` Attribute
 
-Additionally, this release updated the FusionCharts library version to 4.2.0-alpha.0 in `react-native-fusioncharts` to be compatible with the latest React Native version. 
+FusionCharts version 4.3.0 introduces the `plotHoverBrightness` attribute, which brightens chart plots when you hover over values. Set the brightness as a percentage, as CSS `brightness()` does. For example, `plotHoverBrightness: '108'` makes the hovered plot 8% brighter. A hover color that you set still takes priority.
 
-## Upgraded SDKs and Support for Third-Party Integrations
+This addition is available for column, bar, pie, doughnut, funnel, pyramid, heatmap, multi-level pie, radial bar, treemap, sunburst, waterfall, box and whisker, pareto, bubble, cylinder, and thermometer charts, and maps. 
 
-FusionCharts 4.2.0 enhanced support for third-party tools and libraries to better and safer user experience:
-
-- C#: Upgraded to v2 major version, now supporting **.NET 9**.
-- Python: Upgraded to v2 major version, now supporting **Python 3.13.5** and **Django 5.2.4**.
-- Java: Upgraded to v2 major version, now supporting **Java 24**.
-- Upgraded `react-fusioncharts` integration supports the latest version of **React v19**.
-- Upgraded `vue-fusioncharts` integration supports the version **Vue 3.5.17**.
-- Upgraded `angular-fusioncharts` integration supports **Angular v20**.
-
-These updates aim to provide a more seamless experience for improved compatibility, performance, and access to the latest features across all platforms.
+For all new attributes in this release, see the [Changelog](https://www.fusioncharts.com/dev/upgrading/change-log/).

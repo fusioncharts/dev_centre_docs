@@ -22,12 +22,15 @@ FusionCharts Suite XT ships with the following predefined themes:
 * `zune`
 * `ocean`
 * `carbon`
+* `fint`
 * `umber` (since v3.13.5)
+* `nova-light` (since v4.3.0)
+* `nova-dark` (since v4.3.0)
 
-A Column 2D chart showcasing the 6 themes mentioned above is given below:
+A Column 2D chart showcases some of the themes mentioned above:
 
 {% embed_all themes-introduction-to-themes-example-1.js %}
 
 Click [here](http://jsfiddle.net/fusioncharts/0dtjw8a5/) to edit the above chart.
 
-In the above chart, click any **radio** button, to see how the look and feel of the chart change with each theme.
+In the chart above, click any **radio** button to see how the chart's look and feel change with each theme.
