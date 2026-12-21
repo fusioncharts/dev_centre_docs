@@ -14,7 +14,7 @@ The new themes consistently apply updated colors, typography, and visual styling
 
 Use the new `colorScheme` chart attribute to switch between the light and dark themes.
 
-> Note: The Modern Light and Modern Dark themes will be available across both products.  
+> Note: The Modern Light and Modern Dark themes will be available across FusionCharts, FusionTime, and maps.
 
 ## New `plotHoverBrightness` Attribute
 
