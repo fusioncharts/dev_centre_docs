@@ -10,19 +10,20 @@ heading: Version 4.3.x
 
 <h4> New Features</h4>
 
-- FusionCharts 4.3.0 introduces two new themes, **Modern Light** and **Modern Dark**, for all chart types, FusionTime and maps. Apply them with `theme: 'nova-light'` or `theme: 'nova-dark'`.
-  - Use the new `colorScheme` chart attribute to switch between light and dark. Set `theme: 'nova'` with `colorScheme: 'light'` or `colorScheme: 'dark'`, or call `chart.setChartAttribute('colorScheme', 'dark')` on a rendered chart. Both Nova theme files must be loaded to switch.
+- FusionCharts 4.3.0 introduces two new themes for all chart types, FusionTime and maps: **Modern Light** (`theme: 'nova-light'`) and **Modern Dark** (`theme: 'nova-dark'`).
+  - New chart attribute `colorScheme` switches between light and dark. Set `theme: 'nova'` and `colorScheme: 'light'` or `'dark'`. Without `colorScheme`, `nova` uses Modern Light.
+  - To switch a rendered chart, call `chart.setChartAttribute('colorScheme', 'dark')`. You do not need to create the chart again. Load both Nova theme files to switch.
 - Added tooltip styling attributes for all charts:
   - **Padding:** `toolTipPaddingX` and `toolTipPaddingY`. `toolTipPadding` now accepts 2 to 4 values in CSS order.
   - **Shadow:** `toolTipShadowColor`, `toolTipShadowAlpha`, `toolTipShadowBlur`, `toolTipShadowXOffset`, and `toolTipShadowYOffset`.
-  - **Text:** font size and weight for the tooltip title, label and value (for example, `toolTipTitleFontSize` and `toolTipValueFontWeight`), plus `toolTipLabelColor` and `toolTipValueColor`.
+  - **Text:** font size and weight for the tooltip title, label and value (for example, `toolTipTitleFontSize` and `toolTipValueFontWeight`), plus `toolTipLabelColor` and `toolTipValueColor`. Each chart adds one `<style>` element. With a Content Security Policy, the chart uses the nonce from the page's CSP `<meta>` tag, or the chart's `nonce` attribute.
 - FusionCharts 4.3.0 adds hover and crossline attributes:
   - `plotHoverBrightness` brightens a hovered plot by a percentage, like CSS `brightness()`. It works on Column, Bar, Pie, Doughnut, Funnel, Pyramid, Heatmap, Multi-level Pie, Radial Bar, Treemap, Sunburst, Waterfall, Box and Whisker, Pareto, Bubble, Cylinder, and Thermometer charts, as well as in maps.
-  - `crossLineIn3D` and `crossLineInRealtime` show the crossline on 3D and real-time charts.
+  - `crossLineIn3D` and `crossLineInRealtime` show the crossline on 3D and real-time charts. Use them with `drawCrossLine: 1`.
 - Added legend layout attributes:
   - `legendItemGap`, `legendItemFlow`, `legendIconTextGap` and `legendRowAlignment`. `legendItemGap` also works in FusionTime.
   - `legendItemBgAlpha` for Box and Whisker charts.
-- Added numeric font weights (100 to 900) to `captionFontWeight`, `subCaptionFontWeight`, `axisNameFontWeight`, `labelFontWeight`, `legendItemFontWeight` and `legendCaptionFontWeight`.
+- Added numeric font weights (100 to 900) for `captionFontWeight`, `subCaptionFontWeight`, `axisNameFontWeight`, `labelFontWeight`, `legendItemFontWeight` and `legendCaptionFontWeight`.
 - Added no-data message attributes: `dataEmptyMessageFontBold` and `dataEmptyMessageShowBackground` style the message, and `dataEmptyMessageOnEmptySeries` shows it when every series is empty.
 - FusionCharts 4.3.0 introduces the following new color and fill attributes:
   - **Waterfall 2D:** `sumColor` and `sumHoverColor` set the color of the sum column and its hover color.
@@ -43,6 +44,7 @@ heading: Version 4.3.x
   - **Toolbar (all charts):** `toolbarColorsInAllStates`, `toolbarButtonHoverBorderColor`, `toolbarSymbolHoverColor`, and `toolbarDisabledAlpha`.
   - **Scroll bar (scroll charts):** `scrollTrackColor`, `scrollThumbColor`, `scrollTrackBorderColor`, and `scrollThumbBorderColor`.
   - **Multi-axis line:** `checkBoxBgColor`, `checkBoxBorderColor`, `checkBoxCheckColor`, `checkBoxBorderThickness`, and `checkBoxRadius` style the axis checkboxes.
+- FusionCharts 4.3.0 ships with **FusionTime 2.9.12**, which adds style options for time-series charts. See the [FusionTime release notes](https://www.fusioncharts.com/dev/fusiontime/release-notes).
 
 > Note: All new attributes are optional, so existing charts keep working without changes. The Modern Light and Modern Dark themes require FusionCharts 4.3.0 or later.
 
@@ -62,5 +64,6 @@ heading: Version 4.3.x
 - Fixed an issue where a theme value ending in an escaped `!important` was written as `!imporant` and ignored by the browser.
 - Fixed an issue where, with several themes applied to one chart, a theme value defined as a function was overwritten by an earlier theme.
 - Fixed an issue where all map regions showed the same color when a theme supplied color stops for a map that had none of its own.
-- Fixed errors in Marimekko, Stacked Bar, Stacked Column, Multi-axis, Drag Node, and Error Scatter charts with an empty dataset or empty categories.
-- Fixed the error when moving the mouse over a Drag Node chart with no data.
+- Marimekko, Stacked Bar, Stacked Column, Multi-axis, Drag Node and Error Scatter charts no longer show errors with an empty dataset or empty categories.
+- A Drag Node chart with no data no longer shows an error when you move the mouse over it.
+- The `onChangeCrossLine` event no longer fires for a chart that is disposed right after the mouse leaves it.
