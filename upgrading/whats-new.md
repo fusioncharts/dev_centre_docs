@@ -12,7 +12,7 @@ This release introduces two new themes, **Modern Light** and **Modern Dark**. Th
 
 The new themes consistently apply updated colors, typography, and visual styling across supported chart components. Users can choose either Modern Light or Modern Dark for an updated look and feel. Apply the new themes to your charts by using `nova-light` or `nova-dark`.
 
-Use the new `colorScheme` chart attribute to switch between the light and dark themes.
+Use the new `colorScheme` chart attribute to switch between light and dark. Set `theme: 'nova'` with `colorScheme: 'light'` or `colorScheme: 'dark'`, or call `chart.setChartAttribute('colorScheme', 'dark')` on a rendered chart.
 
 > Note: The Modern Light and Modern Dark themes will be available across FusionCharts, FusionTime, and maps.
 
