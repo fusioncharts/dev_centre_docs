@@ -6,7 +6,7 @@ heading: What's New
 
 This section is for users using the previous version of FusionCharts in their application. Here, we'll talk about the new features introduced in v4.3.x.
 
-## New Modern Themes
+## New Nova Themes
 
 This release introduces two new themes, `nova-light` and `nova-dark`. These themes provide a contemporary visual experience aligned with the current design trends.	  
 
