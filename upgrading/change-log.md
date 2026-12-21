@@ -46,7 +46,7 @@ heading: Version 4.3.x
   - **Multi-axis line:** `checkBoxBgColor`, `checkBoxBorderColor`, `checkBoxCheckColor`, `checkBoxBorderThickness`, and `checkBoxRadius` style the axis checkboxes.
 - FusionCharts 4.3.0 ships with **FusionTime 2.9.12**, which adds style options for time-series charts. See the [FusionTime release notes](https://www.fusioncharts.com/dev/fusiontime/release-notes).
 
-> Note: All new attributes are optional, so existing charts keep working without changes. The Modern Light and Modern Dark themes require FusionCharts 4.3.0 or later.
+> Note: All new attributes are optional, so existing charts keep working without changes. The Nova Light and Nova Dark themes require FusionCharts 4.3.0 or later.
 
 <h4>Improvements</h4>
 
