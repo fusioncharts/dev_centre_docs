@@ -10,15 +10,15 @@ heading: Version 4.3.x
 
 <h4> New Features</h4>
 
-- FusionCharts 4.3.0 introduces two new themes for all chart types, FusionTime and maps: **Modern Light** (`theme: 'nova-light'`) and **Modern Dark** (`theme: 'nova-dark'`).
-  - New chart attribute `colorScheme` switches between light and dark. Set `theme: 'nova'` and `colorScheme: 'light'` or `'dark'`. Without `colorScheme`, `nova` uses Modern Light.
-  - To switch a rendered chart, call `chart.setChartAttribute('colorScheme', 'dark')`. You do not need to create the chart again. Load both Nova theme files to switch.
+- FusionCharts 4.3.0 introduces two new themes for all chart types, FusionTime and maps: **Nova Light** (`theme: 'nova-light'`) and **Nova Dark** (`theme: 'nova-dark'`).
+  - New chart attribute `colorScheme` switches between light and dark. Set `theme: 'nova'` and `colorScheme: 'light'` or `'dark'`. Without `colorScheme`, `nova` uses Light.
+  - To switch a rendered chart, call `chart.setChartAttribute('colorScheme', 'dark')`. You do not need to recreate the chart. Load both Nova theme files to switch.
 - Added tooltip styling attributes for all charts:
   - **Padding:** `toolTipPaddingX` and `toolTipPaddingY`. `toolTipPadding` now accepts 2 to 4 values in CSS order.
   - **Shadow:** `toolTipShadowColor`, `toolTipShadowAlpha`, `toolTipShadowBlur`, `toolTipShadowXOffset`, and `toolTipShadowYOffset`.
   - **Text:** font size and weight for the tooltip title, label and value (for example, `toolTipTitleFontSize` and `toolTipValueFontWeight`), plus `toolTipLabelColor` and `toolTipValueColor`. Each chart adds one `<style>` element. With a Content Security Policy, the chart uses the nonce from the page's CSP `<meta>` tag, or the chart's `nonce` attribute.
 - FusionCharts 4.3.0 adds hover and crossline attributes:
-  - `plotHoverBrightness` brightens a hovered plot by a percentage, like CSS `brightness()`. It works on Column, Bar, Pie, Doughnut, Funnel, Pyramid, Heatmap, Multi-level Pie, Radial Bar, Treemap, Sunburst, Waterfall, Box and Whisker, Pareto, Bubble, Cylinder, and Thermometer charts, as well as in maps.
+  - `plotHoverBrightness` sets the brightness of a hovered plot as a percentage, like CSS `brightness()`. For example, `108` shows the plot 8% brighter. It applies to plots without a hover color of their own. A hover color that you set still takes priority. It works on Column, Bar, Pie, Doughnut, Funnel, Pyramid, Heatmap, Multi-level Pie, Radial Bar, Treemap, Sunburst, Waterfall, Box and Whisker, Pareto, Bubble, Cylinder, and Thermometer charts, as well as in maps.
   - `crossLineIn3D` and `crossLineInRealtime` show the crossline on 3D and real-time charts. Use them with `drawCrossLine: 1`.
 - Added legend layout attributes:
   - `legendItemGap`, `legendItemFlow`, `legendIconTextGap` and `legendRowAlignment`. `legendItemGap` also works in FusionTime.
@@ -34,12 +34,12 @@ heading: Version 4.3.x
   - **LED gauges (HLED and VLED):** `ledUnlitColor`, `ledUnlitAlpha` and `ledGapColor` style unlit segments and gaps.
 - FusionCharts 4.3.0 adds style and border attributes to the following charts:
   - **Gauges (Cylinder, Thermometer, HLED and VLED):** `useFlatGaugeFill` gives gauges a flat look.
-  - **3D charts:** `canvasBaseFlat` makes the canvas base flat.
+  - **3D charts:** `canvasBaseFlat` draws the canvas base in one flat color, without shading.
   - **Doughnut:** `doughnutHoleBorderThickness`, `doughnutHoleBorderColor` and `doughnutHoleBorderAlpha` style the hole border.
 - This release adds label and tooltip attributes to the following charts:
   - **Doughnut:** `centerLabelLeadMacros` adds the `$leadPercent`, `$leadValue` and `$leadLabel` macros to the center label, and `showCenterLabel3D` shows the center label on Doughnut 3D charts.
   - **Dual y-axis charts:** `trendValuesOutsideLabels` keeps trend values clear of the axis labels.
-  - **ErrorBar 2D:** `showErrorBarToolTip` shows tooltips for error bars.
+  - **ErrorBar 2D:** `showErrorBarToolTip` keeps the plot tooltips visible while the crossline is on.
 - FusionCharts 4.3.0 added the following toolbar, scroll bar, and checkbox attributes:
   - **Toolbar (all charts):** `toolbarColorsInAllStates`, `toolbarButtonHoverBorderColor`, `toolbarSymbolHoverColor`, and `toolbarDisabledAlpha`.
   - **Scroll bar (scroll charts):** `scrollTrackColor`, `scrollThumbColor`, `scrollTrackBorderColor`, and `scrollThumbBorderColor`.
