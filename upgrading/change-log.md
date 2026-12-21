@@ -62,3 +62,5 @@ heading: Version 4.3.x
 - Fixed an issue where all map regions showed the same color when a theme supplied color stops for a map that had none of its own.
 - Fixed errors in Marimekko, Stacked Bar, Stacked Column, Multi-axis, Drag Node, and Error Scatter charts with an empty dataset or empty categories.
 - Fixed the error when moving the mouse over a Drag Node chart with no data.
+
+> Note: All new attributes are optional, so existing charts keep working without changes. The Modern Light and Modern Dark themes require FusionCharts 4.3.0 or later.
